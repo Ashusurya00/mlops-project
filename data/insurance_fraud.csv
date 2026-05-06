@@ -1,0 +1,1001 @@
+policy_id,age,policy_annual_premium,umbrella_limit,insured_sex,insured_education_level,incident_type,collision_type,incident_severity,authorities_contacted,number_of_vehicles_involved,property_damage,bodily_injuries,witnesses,police_report_available,total_claim_amount,auto_make,fraud_reported
+1,56,1238.9271409893045,0,FEMALE,Masters,Parked Car,Front Collision,Trivial Damage,Other,4,NO,2,1,?,70617.65622370399,Ford,1
+2,69,993.1274154312623,0,MALE,PhD,Vehicle Theft,Side Collision,Total Loss,Police,4,NO,2,3,YES,91172.70510455682,BMW,0
+3,46,1450.1012814750886,1000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,4,YES,0,1,?,65283.22436777514,Volkswagen,0
+4,32,860.2184281672896,0,FEMALE,College,Vehicle Theft,None,Minor Damage,Other,2,NO,2,1,NO,77402.69478204648,Volkswagen,0
+5,60,613.7949921629959,1000000,MALE,College,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,3,YES,1,3,NO,35900.41731221707,Audi,0
+6,25,693.3195828659739,5000000,FEMALE,PhD,Multi-vehicle Collision,None,Major Damage,Other,2,YES,1,1,?,18401.50468815082,Toyota,1
+7,38,692.0687584366586,2000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,2,NO,1,1,YES,64313.08879566742,BMW,1
+8,56,727.8540402684415,2000000,MALE,College,Single Vehicle Collision,Front Collision,Minor Damage,None,1,NO,2,0,YES,32844.34346353776,Volkswagen,0
+9,36,708.2407589741152,0,FEMALE,PhD,Vehicle Theft,None,Total Loss,None,4,NO,1,2,NO,86021.3445470803,Volkswagen,0
+10,40,1461.3121172048218,1000000,MALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Other,2,YES,0,0,YES,12350.542192802857,Volkswagen,0
+11,28,772.8201265987173,2000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Police,4,?,2,2,?,43403.02360333906,Ford,0
+12,28,1018.5009249857948,1000000,MALE,College,Single Vehicle Collision,None,Trivial Damage,Police,2,NO,1,3,?,39733.08728679174,Toyota,0
+13,41,1845.1826148590178,1000000,MALE,College,Vehicle Theft,Rear Collision,Total Loss,Fire,2,NO,0,3,NO,93811.57997003758,Honda,0
+14,70,1210.9424603943085,0,MALE,College,Parked Car,None,Minor Damage,Police,1,NO,0,3,NO,15398.166580379948,Volkswagen,1
+15,53,1501.3366077815408,2000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Major Damage,Police,3,YES,1,2,NO,1083.697818699894,BMW,0
+16,57,758.4798068024447,0,MALE,College,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,YES,0,2,YES,23884.712759431048,Volkswagen,0
+17,41,788.4335282130062,0,MALE,PhD,Vehicle Theft,Side Collision,Trivial Damage,Other,2,?,1,2,?,82045.65829088859,Toyota,0
+18,20,561.3029243997183,2000000,MALE,High School,Parked Car,Side Collision,Total Loss,None,1,NO,0,3,?,21011.249423097004,Honda,0
+19,39,753.4025946082468,2000000,MALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Fire,4,YES,2,2,?,24163.71856417772,Ford,0
+20,70,917.8855085479379,5000000,MALE,Masters,Multi-vehicle Collision,Rear Collision,Total Loss,Other,4,?,2,1,NO,13076.890573227398,Audi,0
+21,19,765.5157264151203,5000000,FEMALE,College,Vehicle Theft,Front Collision,Minor Damage,Fire,2,NO,2,0,?,71572.07670732639,BMW,0
+22,41,633.0538006355835,1000000,FEMALE,College,Single Vehicle Collision,Side Collision,Trivial Damage,Other,3,YES,2,3,YES,7010.501631491176,Audi,0
+23,61,680.9538066509012,2000000,FEMALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,Fire,1,NO,2,0,YES,33187.70940261931,Ford,1
+24,47,1191.1681520490888,5000000,FEMALE,PhD,Multi-vehicle Collision,None,Total Loss,Other,3,NO,1,1,?,28321.622789434357,Toyota,0
+25,55,809.5005776086888,1000000,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,4,YES,2,2,NO,55560.457006036464,Toyota,0
+26,19,1046.404791572113,1000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Other,3,YES,2,0,?,73068.58487547158,Ford,0
+27,38,1255.1259062822853,1000000,FEMALE,Masters,Vehicle Theft,Front Collision,Total Loss,Fire,4,YES,2,1,YES,53334.355826205065,Volkswagen,1
+28,50,1535.592242944048,5000000,MALE,PhD,Multi-vehicle Collision,Rear Collision,Minor Damage,None,1,NO,2,1,YES,93109.49669820926,Ford,0
+29,29,558.9682097616484,2000000,FEMALE,College,Vehicle Theft,None,Trivial Damage,None,1,NO,0,0,YES,95149.11962484446,BMW,0
+30,39,1699.115598363564,0,MALE,PhD,Multi-vehicle Collision,None,Minor Damage,Police,2,?,2,3,?,36210.38631700169,Honda,1
+31,61,1441.8505842363616,1000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,Other,2,NO,2,0,YES,77790.26958986178,Audi,0
+32,42,622.6385479233079,5000000,FEMALE,Masters,Multi-vehicle Collision,None,Trivial Damage,Fire,3,YES,1,3,NO,73906.25818849215,Audi,0
+33,66,1810.3679361601658,5000000,MALE,College,Multi-vehicle Collision,Side Collision,Minor Damage,Other,1,NO,0,2,?,89307.16271131225,Toyota,0
+34,44,1881.3086007977197,0,MALE,College,Parked Car,Side Collision,Total Loss,None,1,?,1,3,?,44849.569656749554,Volkswagen,1
+35,59,591.6169397822956,0,MALE,College,Multi-vehicle Collision,None,Total Loss,Other,2,?,2,2,YES,53094.27140105944,Toyota,0
+36,45,915.3164722208055,5000000,MALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Fire,4,YES,1,0,YES,41635.853926799246,BMW,0
+37,33,1709.301919689592,2000000,FEMALE,College,Parked Car,Rear Collision,Total Loss,Other,3,YES,1,2,NO,85052.65423804059,Ford,0
+38,32,1622.3895355754876,0,FEMALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Fire,3,?,2,1,?,23047.261304677224,Audi,1
+39,64,776.781529034566,5000000,FEMALE,Masters,Parked Car,Rear Collision,Trivial Damage,None,2,?,0,2,YES,24046.936916420225,BMW,0
+40,68,814.0239850050655,0,FEMALE,High School,Single Vehicle Collision,None,Major Damage,None,1,?,0,3,NO,37323.24984735027,Toyota,0
+41,61,1055.708154187073,2000000,FEMALE,PhD,Parked Car,None,Total Loss,None,2,YES,1,3,YES,23111.248927024884,Toyota,1
+42,72,1226.784477786532,1000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Total Loss,Police,2,?,2,3,?,56144.58295785059,Audi,0
+43,69,1427.382157295444,0,FEMALE,Masters,Vehicle Theft,Rear Collision,Total Loss,None,2,?,1,2,YES,13535.561638900681,Toyota,1
+44,74,1053.3704593546586,2000000,FEMALE,High School,Parked Car,Front Collision,Minor Damage,Other,2,YES,1,3,?,32086.603318465128,Volkswagen,1
+45,20,1193.8020741997218,5000000,FEMALE,Masters,Parked Car,None,Major Damage,Police,4,NO,1,3,YES,91353.12537771143,Toyota,1
+46,54,1621.2064072006349,0,FEMALE,High School,Vehicle Theft,Front Collision,Minor Damage,None,4,NO,2,1,?,40981.62547116041,Honda,0
+47,68,555.0248043358969,0,MALE,College,Single Vehicle Collision,Side Collision,Major Damage,Other,1,?,2,2,NO,74848.54827770157,Ford,0
+48,24,878.6554165160312,5000000,FEMALE,High School,Parked Car,Rear Collision,Trivial Damage,Other,2,NO,0,1,?,11434.872951486745,Toyota,1
+49,38,1570.0243788268288,1000000,MALE,College,Single Vehicle Collision,Rear Collision,Minor Damage,Other,4,NO,2,3,NO,24831.694363364288,Honda,1
+50,26,1842.810256530799,5000000,MALE,College,Parked Car,None,Minor Damage,Fire,1,NO,1,3,?,80753.82755791683,BMW,0
+51,56,1267.516163173499,0,MALE,PhD,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,2,NO,1,3,NO,76322.99433534044,Toyota,1
+52,35,1298.1702278979735,5000000,MALE,College,Parked Car,None,Major Damage,Other,3,?,0,2,YES,38676.97626752273,Volkswagen,0
+53,21,660.7580170096641,2000000,FEMALE,College,Vehicle Theft,Side Collision,Total Loss,Fire,4,NO,2,0,?,95444.25051314408,BMW,0
+54,42,1171.1185502351818,5000000,MALE,High School,Vehicle Theft,Rear Collision,Trivial Damage,None,1,NO,1,3,YES,91073.23728187109,Toyota,0
+55,31,1298.9258996825347,0,FEMALE,Masters,Single Vehicle Collision,None,Total Loss,Other,3,YES,0,3,NO,96233.84483631275,Audi,1
+56,67,863.7057554520945,5000000,FEMALE,PhD,Parked Car,Front Collision,Total Loss,Fire,2,?,0,3,?,42848.67754975976,Honda,0
+57,26,903.8648464240714,1000000,MALE,College,Single Vehicle Collision,None,Trivial Damage,Other,2,YES,1,3,?,19827.611010199733,Honda,0
+58,43,1065.926244656934,5000000,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Major Damage,Police,2,YES,1,2,YES,62703.19804522497,Audi,1
+59,70,530.1067966665895,1000000,MALE,High School,Multi-vehicle Collision,Side Collision,Total Loss,Police,4,?,2,0,?,68508.83851209193,Ford,0
+60,19,983.1187483747674,2000000,MALE,College,Multi-vehicle Collision,Rear Collision,Trivial Damage,None,1,NO,0,0,?,12631.634266606949,Volkswagen,0
+61,37,817.172010494817,1000000,FEMALE,High School,Vehicle Theft,Rear Collision,Minor Damage,Other,3,YES,1,0,YES,78669.655126161,Honda,0
+62,45,991.2460282668719,5000000,FEMALE,PhD,Single Vehicle Collision,None,Minor Damage,Fire,1,?,0,3,?,1904.2159540200566,BMW,0
+63,64,679.6431977288769,0,MALE,High School,Vehicle Theft,Front Collision,Minor Damage,None,4,NO,2,3,YES,48324.56590893066,Volkswagen,0
+64,24,1835.7909211098424,1000000,FEMALE,PhD,Parked Car,Rear Collision,Trivial Damage,Other,1,?,1,0,YES,33168.52432354,Honda,1
+65,61,1390.388680331073,2000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Minor Damage,None,4,YES,2,0,YES,74056.2756839185,Ford,0
+66,25,1518.6534787167343,1000000,FEMALE,PhD,Single Vehicle Collision,None,Total Loss,Fire,2,NO,0,3,YES,31344.796669439413,BMW,1
+67,64,1683.7568579110075,1000000,MALE,Masters,Parked Car,Front Collision,Minor Damage,None,3,NO,2,3,YES,82698.03056682518,Volkswagen,0
+68,52,1247.663298393586,1000000,MALE,High School,Parked Car,None,Minor Damage,None,2,?,2,1,NO,59535.85352920298,BMW,0
+69,31,630.3804321311355,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Total Loss,None,1,NO,0,1,NO,79409.946840031,Audi,0
+70,34,1305.6598127278216,5000000,FEMALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Other,2,YES,2,1,YES,98935.12972017842,Toyota,0
+71,53,1380.2616770313186,1000000,FEMALE,Masters,Parked Car,Front Collision,Total Loss,Fire,3,YES,0,0,NO,67947.91873978132,Audi,0
+72,67,1618.159211276495,1000000,FEMALE,High School,Vehicle Theft,Side Collision,Minor Damage,Police,2,YES,1,2,NO,98496.53660452824,Volkswagen,0
+73,57,1147.4893193445191,0,FEMALE,Masters,Parked Car,Front Collision,Total Loss,Other,3,?,0,3,?,2980.749059478364,Toyota,0
+74,21,691.3704541933456,2000000,MALE,College,Single Vehicle Collision,Side Collision,Minor Damage,Police,3,NO,0,1,YES,33880.18484953247,Audi,0
+75,19,925.6638586980866,1000000,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,Police,2,NO,1,2,NO,10874.541129774683,Toyota,0
+76,23,1044.6234445979526,2000000,MALE,PhD,Multi-vehicle Collision,None,Trivial Damage,Other,4,NO,0,3,?,26304.262645305513,Honda,0
+77,71,1468.875861997402,1000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Total Loss,Other,1,YES,1,2,?,83904.90112266487,BMW,1
+78,59,1356.1674570033679,5000000,MALE,College,Parked Car,Front Collision,Minor Damage,Fire,4,NO,1,0,YES,3329.0942060764223,Toyota,0
+79,21,1034.1450888467693,5000000,FEMALE,Masters,Vehicle Theft,Side Collision,Minor Damage,Fire,4,YES,0,0,YES,52066.27527966613,Honda,0
+80,71,1979.7728731894695,1000000,MALE,Masters,Multi-vehicle Collision,Front Collision,Major Damage,None,2,NO,2,0,?,56756.15788248406,Ford,1
+81,46,1408.6622290353307,5000000,FEMALE,High School,Vehicle Theft,Rear Collision,Total Loss,Police,1,YES,2,1,YES,56158.99955252841,Audi,1
+82,35,855.8401876039917,1000000,MALE,Masters,Parked Car,Side Collision,Trivial Damage,Fire,1,NO,1,3,YES,47582.17767494325,Ford,0
+83,43,652.6737089306056,5000000,MALE,High School,Single Vehicle Collision,Rear Collision,Total Loss,None,4,?,2,0,?,79081.23618049856,Volkswagen,0
+84,61,729.288708776498,0,MALE,College,Multi-vehicle Collision,None,Total Loss,Fire,2,?,2,1,?,13440.954641604561,Honda,0
+85,51,868.9365925767622,0,MALE,PhD,Parked Car,Front Collision,Trivial Damage,Other,1,YES,0,1,YES,31126.643853523652,Ford,0
+86,27,741.0220598893335,0,MALE,PhD,Multi-vehicle Collision,Front Collision,Total Loss,Fire,4,YES,1,1,NO,61611.032739172755,Ford,1
+87,53,779.8505360769586,2000000,MALE,PhD,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,1,NO,1,1,YES,69126.04149016879,Honda,0
+88,31,927.6427530407707,2000000,FEMALE,Masters,Single Vehicle Collision,None,Trivial Damage,Fire,2,NO,0,0,NO,40474.428334527925,BMW,0
+89,48,760.0603929421322,0,MALE,High School,Parked Car,Side Collision,Total Loss,Police,2,?,2,1,?,87549.58920639059,Toyota,1
+90,65,1845.1481369396377,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Total Loss,Other,2,NO,1,0,NO,41607.790329921845,Volkswagen,0
+91,32,620.3506184924634,5000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,Police,1,YES,2,0,?,40337.33582139848,Volkswagen,0
+92,25,1286.767084355382,1000000,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,3,YES,1,1,YES,3717.105422589757,Audi,1
+93,31,1115.5952404844923,1000000,FEMALE,College,Vehicle Theft,Rear Collision,Major Damage,None,1,YES,1,0,YES,55159.01948585391,Toyota,0
+94,40,1973.5679253629096,1000000,FEMALE,High School,Parked Car,Side Collision,Major Damage,Other,3,YES,1,3,?,70897.21576733932,Audi,1
+95,74,668.0583532520785,0,MALE,High School,Multi-vehicle Collision,None,Total Loss,Fire,2,YES,1,3,?,11532.372535333125,Volkswagen,1
+96,57,1096.7833985686125,2000000,MALE,PhD,Multi-vehicle Collision,None,Trivial Damage,Other,4,?,2,2,?,30612.733332178297,Toyota,0
+97,38,1954.2056499130533,5000000,MALE,Masters,Multi-vehicle Collision,Side Collision,Major Damage,Other,3,?,2,3,YES,78147.56968290693,Ford,0
+98,33,1798.2606888409705,5000000,FEMALE,High School,Parked Car,Side Collision,Total Loss,Fire,2,YES,2,0,YES,36655.35159781618,BMW,0
+99,62,1725.60810642392,0,MALE,PhD,Parked Car,Rear Collision,Major Damage,Fire,2,NO,2,0,NO,24236.085957799984,Ford,0
+100,35,886.8542405674098,5000000,MALE,Masters,Vehicle Theft,None,Trivial Damage,None,3,YES,0,3,?,67252.8462901547,BMW,0
+101,64,756.3313810850987,5000000,MALE,College,Parked Car,Side Collision,Total Loss,Other,4,?,1,1,NO,19756.201889398395,Honda,0
+102,70,1502.9648298866464,5000000,MALE,Masters,Parked Car,Side Collision,Trivial Damage,Other,2,YES,1,1,YES,89575.72666635936,Audi,1
+103,41,1894.0639836913788,5000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,Fire,3,?,1,0,NO,10649.279763011482,Audi,0
+104,43,1335.1443395208946,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Major Damage,Police,4,?,0,1,NO,70684.3252480544,Honda,0
+105,42,1357.4190342048498,5000000,MALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,4,YES,2,2,YES,50004.91525850888,Toyota,0
+106,62,919.9686404904262,1000000,FEMALE,Masters,Parked Car,None,Major Damage,Other,2,YES,1,2,YES,87005.96328345966,Honda,1
+107,58,1654.2393997879053,0,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,1,NO,2,3,?,12706.889593521037,Volkswagen,0
+108,46,780.565622836285,2000000,FEMALE,High School,Multi-vehicle Collision,None,Minor Damage,None,1,?,2,3,NO,67821.70235775918,Honda,0
+109,32,985.5188546063655,5000000,FEMALE,High School,Single Vehicle Collision,Rear Collision,Minor Damage,Police,2,NO,0,1,YES,57248.258454220006,BMW,1
+110,62,1138.154657924625,2000000,FEMALE,PhD,Parked Car,Front Collision,Total Loss,Fire,4,YES,0,0,YES,48061.00520978064,Volkswagen,0
+111,18,1261.4155680266826,5000000,MALE,PhD,Vehicle Theft,Side Collision,Total Loss,None,2,?,2,3,NO,49191.58561692357,Honda,0
+112,42,863.6145986226204,1000000,MALE,Masters,Parked Car,Front Collision,Trivial Damage,Other,3,NO,1,2,YES,72225.49848367322,Audi,1
+113,24,672.2552371088053,0,MALE,High School,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,1,NO,1,3,?,93780.39132798872,Ford,0
+114,26,1415.930063662449,5000000,FEMALE,PhD,Vehicle Theft,None,Major Damage,Other,3,NO,0,3,?,9216.040745992905,BMW,1
+115,41,932.9458298603836,5000000,MALE,Masters,Parked Car,None,Minor Damage,None,2,YES,0,2,NO,2048.314496290971,BMW,0
+116,18,1371.8573321339184,5000000,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,2,YES,0,0,?,80589.90876887224,Toyota,0
+117,61,731.5440729113035,5000000,FEMALE,College,Multi-vehicle Collision,Rear Collision,Major Damage,None,4,YES,0,3,YES,10906.121816320858,Ford,1
+118,25,1221.7101527822263,0,FEMALE,High School,Single Vehicle Collision,Front Collision,Minor Damage,None,4,?,0,3,YES,98671.00992843435,BMW,0
+119,41,1298.8841488273788,0,FEMALE,High School,Single Vehicle Collision,Front Collision,Total Loss,None,4,YES,0,3,YES,61972.890070987836,Honda,0
+120,28,577.7353052336404,1000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,?,0,1,YES,65121.552885888654,BMW,1
+121,68,1004.9064172908809,0,MALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Other,4,NO,1,3,NO,19969.28112350794,BMW,1
+122,34,701.6220154084614,5000000,FEMALE,Masters,Parked Car,Side Collision,Trivial Damage,Other,2,NO,0,2,?,24107.199798637776,BMW,1
+123,25,595.0624557091517,1000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Trivial Damage,Police,4,YES,0,0,?,65969.09527961508,Toyota,0
+124,52,1984.940348584918,1000000,MALE,High School,Parked Car,None,Minor Damage,Police,1,NO,1,0,YES,90981.71110962628,BMW,0
+125,52,983.5307674620844,1000000,MALE,College,Single Vehicle Collision,Side Collision,Major Damage,Police,4,YES,1,2,NO,98240.8163963049,BMW,0
+126,50,1714.8116687819522,5000000,FEMALE,High School,Vehicle Theft,Side Collision,Total Loss,Police,3,?,2,1,YES,19883.291568446257,Toyota,0
+127,22,881.9609821456459,2000000,MALE,High School,Vehicle Theft,None,Minor Damage,Other,1,NO,0,2,YES,13498.550308708038,Volkswagen,1
+128,59,1522.254083335894,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Trivial Damage,None,1,YES,0,0,NO,5734.495640302968,Ford,0
+129,56,1640.34178983453,0,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Trivial Damage,None,1,NO,0,2,NO,86842.87211431665,Volkswagen,0
+130,58,1393.4581109117664,0,MALE,Masters,Single Vehicle Collision,Rear Collision,Major Damage,Fire,3,NO,0,1,YES,29542.013200961228,Audi,0
+131,45,1207.3642828252375,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,None,2,YES,2,0,?,281.02218353824094,Toyota,0
+132,24,1117.7613712209027,5000000,FEMALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Other,4,NO,1,1,YES,22459.426797037242,Toyota,1
+133,26,1023.3023998144929,1000000,FEMALE,High School,Vehicle Theft,Side Collision,Total Loss,Other,1,NO,1,2,?,34110.0639019319,BMW,0
+134,25,1894.2937163717388,5000000,FEMALE,Masters,Parked Car,Rear Collision,Total Loss,Other,1,NO,0,3,?,99099.51833271886,BMW,0
+135,29,1745.9291116815937,1000000,MALE,Masters,Single Vehicle Collision,Front Collision,Major Damage,Fire,1,NO,0,2,NO,52401.80522632246,Audi,1
+136,51,1947.540365999769,0,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Minor Damage,Police,2,?,0,1,NO,20550.92336475062,BMW,0
+137,50,686.445835228317,1000000,FEMALE,College,Single Vehicle Collision,None,Major Damage,None,2,NO,2,2,YES,33548.35263687376,Honda,0
+138,65,1596.3012128054663,5000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Major Damage,Other,3,NO,2,3,?,33097.73798693216,BMW,0
+139,72,1907.5106852315569,0,FEMALE,College,Parked Car,Side Collision,Trivial Damage,Other,2,YES,1,1,?,2070.602071671231,BMW,0
+140,40,771.8495992484902,2000000,FEMALE,Masters,Parked Car,Rear Collision,Trivial Damage,Police,4,?,0,2,YES,13604.787111725864,Honda,0
+141,41,599.7444010501663,1000000,MALE,PhD,Vehicle Theft,Rear Collision,Major Damage,Other,3,YES,0,1,YES,69550.1263243508,Audi,1
+142,54,1611.6809739350886,0,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Major Damage,None,3,YES,0,1,YES,12113.07355841639,Honda,0
+143,52,1361.709669769868,1000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,4,YES,0,0,NO,23150.354232951267,Toyota,1
+144,61,1762.7431651374081,0,FEMALE,Masters,Vehicle Theft,Front Collision,Total Loss,Other,4,?,2,0,YES,35138.65611059045,Honda,1
+145,57,709.6585649394342,0,FEMALE,High School,Vehicle Theft,Side Collision,Major Damage,None,4,YES,1,1,YES,75797.72095577915,Ford,0
+146,39,1692.9009677898352,1000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,3,YES,1,2,?,58281.856390307184,Toyota,0
+147,44,802.4409800716169,2000000,MALE,College,Vehicle Theft,Side Collision,Minor Damage,Police,3,YES,2,2,YES,68931.09850035797,BMW,0
+148,52,745.4839142985568,0,MALE,High School,Parked Car,None,Minor Damage,Other,3,NO,0,2,?,56744.531309475205,Toyota,0
+149,18,746.3986968964894,0,FEMALE,High School,Single Vehicle Collision,Front Collision,Major Damage,Other,4,YES,1,3,?,68390.88327966472,Audi,1
+150,52,1721.862080347073,0,FEMALE,PhD,Parked Car,Side Collision,Total Loss,Fire,4,?,1,1,NO,383.9311510308474,Audi,0
+151,54,1497.7958310443,2000000,MALE,Masters,Vehicle Theft,None,Total Loss,Police,1,?,2,1,YES,93096.7246227058,Honda,0
+152,64,1284.598137153679,2000000,MALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,2,NO,0,3,YES,11180.931064393171,Toyota,0
+153,31,1038.2457261852537,5000000,MALE,PhD,Multi-vehicle Collision,None,Major Damage,Fire,1,?,1,1,?,40684.28468809279,BMW,0
+154,20,1815.8008112196624,1000000,FEMALE,High School,Parked Car,Front Collision,Total Loss,Other,4,?,0,1,NO,77126.733187461,Audi,0
+155,18,1088.667661133953,2000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Major Damage,None,3,NO,1,3,NO,43579.54872914145,Volkswagen,0
+156,22,1724.8991592073655,1000000,MALE,College,Vehicle Theft,None,Trivial Damage,Police,4,YES,2,0,YES,94689.57091158483,BMW,0
+157,43,1158.7023628553275,5000000,MALE,Masters,Parked Car,Rear Collision,Trivial Damage,Police,2,NO,0,1,?,46812.135955026795,Volkswagen,0
+158,72,1065.4166441373613,1000000,MALE,College,Multi-vehicle Collision,None,Trivial Damage,Other,1,YES,2,3,YES,87506.44661970687,Ford,0
+159,31,1194.0196785044095,2000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Minor Damage,Other,1,YES,1,2,YES,81101.72852489086,Volkswagen,0
+160,56,952.0668112462131,1000000,FEMALE,College,Single Vehicle Collision,Side Collision,Major Damage,Police,3,?,2,0,YES,98100.53164958845,Audi,0
+161,44,1621.4140702643767,2000000,FEMALE,High School,Vehicle Theft,Front Collision,Trivial Damage,Other,1,NO,2,2,YES,92662.12329702245,Honda,0
+162,26,1254.0805851387186,1000000,MALE,PhD,Multi-vehicle Collision,None,Major Damage,None,1,?,2,1,?,89822.57108781658,Ford,0
+163,32,848.319042720226,2000000,MALE,High School,Vehicle Theft,None,Minor Damage,Police,4,?,1,0,NO,73187.27361789488,Toyota,0
+164,32,1849.3618599118527,2000000,FEMALE,Masters,Parked Car,Rear Collision,Minor Damage,None,1,YES,0,3,YES,36763.114912095254,BMW,1
+165,43,1075.836832059817,1000000,MALE,High School,Single Vehicle Collision,Side Collision,Trivial Damage,None,1,?,2,1,YES,10701.929314633753,Audi,0
+166,59,1315.329291670983,5000000,FEMALE,High School,Parked Car,Side Collision,Trivial Damage,Other,1,NO,0,3,YES,68895.64072121256,Ford,0
+167,30,1859.7081664468203,0,MALE,College,Multi-vehicle Collision,None,Total Loss,None,3,?,1,0,YES,97867.5427256627,Ford,1
+168,68,1436.3569938709882,5000000,MALE,High School,Vehicle Theft,Side Collision,Major Damage,Other,3,?,0,2,NO,72687.78328945371,Audi,1
+169,49,675.3470610625461,1000000,MALE,PhD,Vehicle Theft,Rear Collision,Trivial Damage,Fire,4,YES,2,1,NO,92880.06399080582,Toyota,0
+170,56,1909.7481854202126,5000000,MALE,PhD,Vehicle Theft,Front Collision,Total Loss,Other,1,NO,2,1,NO,80450.04082425612,Toyota,0
+171,66,1441.5620796071266,2000000,FEMALE,Masters,Parked Car,Side Collision,Major Damage,None,3,?,2,3,NO,16395.15604415621,Honda,0
+172,69,1002.3584219856292,0,MALE,PhD,Single Vehicle Collision,None,Trivial Damage,Fire,3,YES,2,0,YES,24995.4566820696,Volkswagen,0
+173,49,708.9081089950809,1000000,FEMALE,College,Parked Car,Front Collision,Total Loss,Other,4,?,2,3,?,34252.3736160588,Toyota,1
+174,21,1691.037783905444,1000000,FEMALE,Masters,Parked Car,Front Collision,Total Loss,None,2,NO,2,0,NO,16909.21838936661,Honda,0
+175,47,1430.1091338927704,1000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Major Damage,Police,1,?,1,1,NO,58206.96813403337,Volkswagen,0
+176,54,1300.1916379644822,0,MALE,College,Multi-vehicle Collision,None,Total Loss,Police,3,?,1,0,YES,97547.50736108163,Ford,0
+177,40,1840.8388745764364,2000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,Other,4,YES,1,1,YES,76169.73746027224,Audi,0
+178,56,1682.895816836796,1000000,FEMALE,PhD,Single Vehicle Collision,None,Major Damage,Other,4,?,0,0,YES,42396.33623183944,Toyota,0
+179,62,727.5123195991267,5000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Major Damage,Police,4,YES,0,2,YES,549.9976499308373,Honda,1
+180,32,967.5831016933223,1000000,MALE,PhD,Multi-vehicle Collision,None,Minor Damage,None,3,NO,1,0,?,31396.273512704054,Ford,0
+181,60,872.7337097216987,1000000,MALE,PhD,Multi-vehicle Collision,Side Collision,Total Loss,None,1,?,0,2,?,52723.252840452304,Toyota,0
+182,46,1615.9194388590154,1000000,FEMALE,College,Single Vehicle Collision,Side Collision,Major Damage,None,2,NO,0,0,NO,32492.66229781186,BMW,0
+183,53,550.298652103669,1000000,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Other,1,NO,2,0,?,11192.388810083567,Ford,0
+184,30,1354.834527306975,2000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Fire,4,?,2,3,NO,44332.21919050327,Toyota,0
+185,49,1643.6880286110359,5000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Fire,4,YES,0,3,NO,25399.95641487505,Ford,1
+186,24,1815.1484551426242,2000000,MALE,High School,Single Vehicle Collision,None,Total Loss,Fire,2,NO,0,1,?,90932.314408504,Audi,0
+187,68,1013.1226230738612,5000000,FEMALE,PhD,Multi-vehicle Collision,None,Major Damage,Fire,1,NO,1,3,NO,10265.277397251471,Audi,1
+188,39,1731.8859570080192,1000000,MALE,Masters,Vehicle Theft,Front Collision,Total Loss,Fire,4,?,0,0,YES,5010.347609598567,Audi,0
+189,45,665.9476054328109,0,MALE,Masters,Single Vehicle Collision,Rear Collision,Minor Damage,Other,4,?,2,3,NO,630.8854985707185,Volkswagen,0
+190,19,1769.6784376017772,2000000,FEMALE,High School,Multi-vehicle Collision,None,Major Damage,Other,1,?,0,0,YES,32874.16148011721,BMW,0
+191,59,691.2329934979737,0,MALE,High School,Parked Car,Side Collision,Trivial Damage,Fire,4,?,1,2,?,66072.64513626877,Audi,0
+192,62,1095.9309358405508,2000000,MALE,High School,Parked Car,Front Collision,Major Damage,Other,1,?,2,0,?,73068.33391289109,BMW,1
+193,74,1695.9430486693304,1000000,FEMALE,College,Single Vehicle Collision,None,Minor Damage,Other,4,?,2,1,NO,45380.84216983414,Audi,0
+194,70,724.8761410231607,2000000,FEMALE,College,Parked Car,Rear Collision,Trivial Damage,Fire,1,YES,2,2,YES,68464.43218048115,Volkswagen,0
+195,23,843.8770928489622,1000000,MALE,College,Vehicle Theft,Rear Collision,Major Damage,None,2,NO,2,1,NO,36055.41221791481,Ford,0
+196,45,1583.3788525895993,2000000,MALE,High School,Parked Car,Front Collision,Trivial Damage,Other,4,YES,0,1,?,66813.84137666303,Toyota,1
+197,45,1580.0548048191115,1000000,FEMALE,PhD,Parked Car,Front Collision,Trivial Damage,None,2,YES,1,1,NO,4155.538931707103,Toyota,0
+198,61,1461.721449327946,1000000,MALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Other,4,?,0,3,NO,39136.223158243716,Audi,0
+199,61,1540.92266670065,5000000,MALE,High School,Single Vehicle Collision,Front Collision,Trivial Damage,Other,4,NO,0,1,YES,79105.8827955546,Toyota,0
+200,37,1314.0866650213943,1000000,MALE,College,Single Vehicle Collision,Front Collision,Total Loss,Fire,3,YES,2,2,?,80320.30244285423,Audi,0
+201,47,877.6985883604291,5000000,MALE,College,Vehicle Theft,Side Collision,Minor Damage,Other,1,?,1,0,NO,71643.26300968189,Audi,0
+202,28,1018.5439902558792,1000000,MALE,High School,Vehicle Theft,Side Collision,Total Loss,Police,2,?,2,1,YES,20503.438194929455,Honda,1
+203,72,772.3965752021385,0,MALE,High School,Vehicle Theft,None,Trivial Damage,Police,2,NO,0,2,NO,24795.79138117026,Honda,0
+204,45,1862.6758420004426,1000000,MALE,College,Parked Car,Rear Collision,Total Loss,Fire,2,YES,0,1,YES,99609.26385372477,Honda,0
+205,42,1375.0876921491808,0,FEMALE,PhD,Vehicle Theft,Side Collision,Major Damage,None,1,YES,2,0,YES,10427.462919475793,BMW,0
+206,56,1101.2771251454599,0,FEMALE,College,Multi-vehicle Collision,Side Collision,Trivial Damage,None,3,YES,0,2,NO,18148.203620350698,Honda,0
+207,50,1193.008705466199,1000000,FEMALE,College,Parked Car,Side Collision,Major Damage,None,2,?,0,2,?,13089.622939448245,Audi,0
+208,18,1920.925009417723,0,FEMALE,High School,Single Vehicle Collision,None,Total Loss,Police,1,NO,2,0,?,32832.7308719932,Volkswagen,1
+209,74,730.0271046741203,5000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,None,4,NO,0,2,YES,21096.565939868942,Volkswagen,1
+210,44,1379.3447480251957,2000000,MALE,College,Single Vehicle Collision,None,Trivial Damage,None,2,YES,1,0,?,49819.027158822435,Ford,1
+211,74,1258.833018326699,1000000,MALE,College,Parked Car,Rear Collision,Major Damage,Fire,2,?,2,2,YES,47654.468617323975,Honda,1
+212,69,1417.1813531519717,0,MALE,Masters,Multi-vehicle Collision,Rear Collision,Total Loss,None,3,YES,1,2,?,90160.41138318519,Volkswagen,0
+213,30,527.1652757312607,1000000,MALE,High School,Vehicle Theft,Rear Collision,Total Loss,Police,2,NO,0,0,NO,3570.52074973367,Honda,0
+214,58,1808.1858634162272,5000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Total Loss,Police,2,?,0,0,?,32055.96970910956,Ford,0
+215,20,1898.1774237254185,1000000,MALE,Masters,Single Vehicle Collision,Side Collision,Trivial Damage,Police,4,YES,2,2,YES,59706.12341050931,Volkswagen,0
+216,56,1347.6997753838134,1000000,MALE,College,Single Vehicle Collision,Side Collision,Total Loss,Fire,1,YES,0,2,YES,60519.696008211984,Audi,0
+217,23,1544.9762358153384,0,FEMALE,High School,Parked Car,None,Trivial Damage,Fire,1,?,2,0,?,48064.610278519496,BMW,0
+218,25,1883.7490717659434,5000000,MALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Other,3,NO,2,3,NO,81584.9875273819,Honda,0
+219,44,1560.857951470098,2000000,MALE,College,Vehicle Theft,Rear Collision,Total Loss,None,4,?,2,0,YES,6365.944924304434,Volkswagen,1
+220,26,728.808564371392,2000000,FEMALE,PhD,Parked Car,None,Major Damage,Fire,1,YES,2,2,YES,81567.22778145557,Volkswagen,0
+221,54,1364.4325402502197,0,MALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Police,4,YES,2,2,YES,49525.94861952679,Ford,1
+222,50,1410.072569574284,1000000,MALE,High School,Single Vehicle Collision,Side Collision,Major Damage,Police,1,YES,1,2,YES,13462.693438192517,Audi,0
+223,68,1136.196006953579,0,MALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Fire,4,YES,2,0,YES,88581.62116269371,Toyota,0
+224,59,1604.6663534370844,0,MALE,High School,Multi-vehicle Collision,Front Collision,Major Damage,Fire,3,NO,1,2,NO,64957.95507614225,Volkswagen,0
+225,61,1901.5505221535223,0,MALE,PhD,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,2,NO,0,3,?,16438.214113731512,BMW,0
+226,41,1888.3527693601645,1000000,FEMALE,College,Single Vehicle Collision,None,Major Damage,Other,3,YES,2,1,NO,3461.607367562758,Ford,0
+227,32,1176.2590571061983,5000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,1,NO,0,3,NO,14196.853868431663,Volkswagen,0
+228,71,669.8570687611328,0,FEMALE,College,Multi-vehicle Collision,Side Collision,Trivial Damage,Other,3,NO,2,0,YES,60918.91622202132,Volkswagen,0
+229,49,1977.261798443502,1000000,FEMALE,College,Parked Car,Front Collision,Total Loss,Other,2,NO,1,2,NO,18011.69390247884,Ford,0
+230,49,1758.347129668901,5000000,FEMALE,High School,Vehicle Theft,Rear Collision,Trivial Damage,None,3,YES,1,0,YES,22653.731180015307,Ford,0
+231,41,686.9940218049003,0,FEMALE,PhD,Single Vehicle Collision,Front Collision,Minor Damage,Police,1,?,1,1,NO,2611.4586030557866,Honda,0
+232,58,1881.2628239260584,2000000,MALE,Masters,Single Vehicle Collision,None,Total Loss,Police,1,?,0,0,YES,72320.7741566365,Volkswagen,0
+233,69,1804.8445430931924,5000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Total Loss,Fire,3,?,2,2,YES,81055.40353596777,Toyota,0
+234,66,1278.2570856891082,0,FEMALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,Fire,2,YES,0,1,NO,79705.13285953511,BMW,0
+235,66,1386.9131536173938,5000000,MALE,Masters,Single Vehicle Collision,None,Trivial Damage,None,3,NO,1,1,NO,12844.058321291996,Audi,0
+236,69,1098.5040558051955,5000000,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,2,NO,0,2,?,90339.78262613706,Audi,0
+237,29,582.142458233047,5000000,FEMALE,PhD,Parked Car,Side Collision,Minor Damage,Fire,4,YES,1,2,?,67260.65506446059,Toyota,0
+238,56,1002.7958624688514,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Major Damage,Fire,2,YES,1,2,?,89763.10937544877,Ford,1
+239,19,1704.280172897017,5000000,FEMALE,College,Parked Car,Front Collision,Major Damage,Police,4,?,1,0,NO,44771.33440261329,Ford,0
+240,20,506.94803450690426,5000000,MALE,PhD,Parked Car,None,Total Loss,Police,3,?,2,3,NO,43751.790622261404,Ford,0
+241,66,1000.2487575367163,0,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,2,YES,2,0,YES,78475.19821662104,Volkswagen,0
+242,54,1097.253040386415,2000000,MALE,College,Single Vehicle Collision,None,Total Loss,Police,4,?,1,0,?,9420.455762126678,Ford,0
+243,66,1306.0934044068845,1000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Minor Damage,None,4,NO,0,3,YES,52135.316259825086,Ford,0
+244,73,1879.7834246191408,5000000,FEMALE,College,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,4,YES,0,2,YES,83654.78513955945,Volkswagen,0
+245,34,1019.5189915489419,1000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Police,1,YES,2,2,YES,83036.23705065018,Volkswagen,0
+246,66,1020.4298028443416,0,FEMALE,Masters,Parked Car,Side Collision,Major Damage,None,3,NO,1,3,YES,95617.67234860266,Toyota,0
+247,19,1606.2518721646225,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Minor Damage,Police,4,NO,0,3,?,69857.4320937016,Honda,0
+248,19,1178.3269113347108,2000000,FEMALE,High School,Vehicle Theft,None,Major Damage,Police,2,NO,1,0,YES,20856.285881028864,Volkswagen,0
+249,45,836.907234409973,1000000,MALE,College,Parked Car,None,Major Damage,Police,4,?,0,1,NO,2126.003457968624,BMW,0
+250,71,1178.65927419904,5000000,FEMALE,High School,Vehicle Theft,Rear Collision,Trivial Damage,Fire,1,YES,2,3,NO,47993.63828284748,Ford,0
+251,40,711.2855305696997,0,FEMALE,College,Parked Car,Rear Collision,Total Loss,Other,3,?,1,0,NO,51419.0161756933,Honda,0
+252,54,764.5804797593349,2000000,MALE,Masters,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,1,NO,1,1,?,24102.23219144325,Audi,1
+253,49,1247.5516591092196,1000000,MALE,PhD,Single Vehicle Collision,Front Collision,Total Loss,None,1,?,0,2,YES,12557.27496764796,Toyota,1
+254,50,1128.388174256822,1000000,FEMALE,PhD,Parked Car,None,Total Loss,Fire,1,NO,0,2,?,58662.195802431845,Honda,0
+255,18,1872.26885160215,5000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,2,?,0,0,YES,76449.14183501172,Volkswagen,0
+256,36,1043.5908486749497,2000000,MALE,High School,Single Vehicle Collision,Side Collision,Total Loss,None,3,?,1,0,?,99316.09494865703,Ford,0
+257,19,1370.8825254170652,2000000,FEMALE,High School,Single Vehicle Collision,None,Major Damage,Police,3,NO,2,3,?,75854.4314593308,Ford,0
+258,70,1448.3964318792955,2000000,MALE,Masters,Parked Car,Rear Collision,Major Damage,Other,2,?,2,2,YES,79383.87818413254,Ford,1
+259,61,519.6416848825005,2000000,MALE,College,Single Vehicle Collision,None,Total Loss,Police,3,YES,0,0,?,61684.44173505687,Honda,1
+260,43,1495.3060580250658,0,FEMALE,Masters,Parked Car,Side Collision,Major Damage,None,1,?,2,2,YES,98593.67363110477,Ford,0
+261,49,767.0539503046272,2000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,?,0,2,NO,64031.64287294559,Volkswagen,0
+262,23,1941.6054762041827,1000000,MALE,High School,Vehicle Theft,None,Major Damage,Other,2,YES,2,3,NO,86039.30331133046,Honda,0
+263,49,722.9940916296695,1000000,MALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,1,NO,1,1,NO,94583.88615947147,Ford,0
+264,72,1121.9361855905356,0,FEMALE,PhD,Vehicle Theft,None,Major Damage,None,2,YES,0,3,?,92992.86420000604,Audi,1
+265,21,628.0245021179658,1000000,MALE,PhD,Parked Car,Rear Collision,Minor Damage,Police,4,?,2,0,NO,38203.392843957314,Audi,1
+266,72,1995.3113777689211,1000000,MALE,PhD,Vehicle Theft,Front Collision,Minor Damage,Other,1,NO,1,3,YES,7958.33962559444,BMW,0
+267,28,1253.2925154968639,2000000,MALE,Masters,Parked Car,Rear Collision,Major Damage,Fire,1,?,2,3,NO,17270.182883670757,Ford,0
+268,73,1393.0775259800657,1000000,FEMALE,High School,Single Vehicle Collision,None,Major Damage,Fire,3,?,1,2,NO,6016.408209121087,Ford,0
+269,34,600.6147160826413,0,MALE,PhD,Single Vehicle Collision,Front Collision,Minor Damage,Fire,1,YES,1,3,?,10629.15378943109,Honda,0
+270,55,1624.9407055987667,2000000,MALE,High School,Parked Car,Rear Collision,Minor Damage,Police,2,YES,2,0,YES,18546.659464780394,Honda,1
+271,41,814.8583896433786,5000000,FEMALE,Masters,Vehicle Theft,None,Major Damage,Other,3,NO,2,1,?,34175.32222708144,Ford,0
+272,22,1847.0814341610705,2000000,MALE,PhD,Single Vehicle Collision,None,Major Damage,Police,4,NO,1,3,?,54399.610692850074,BMW,0
+273,69,807.7094607230108,0,MALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Police,2,NO,1,3,YES,71197.03772957309,Ford,0
+274,51,786.0315809954998,2000000,FEMALE,Masters,Single Vehicle Collision,None,Minor Damage,Police,4,?,1,1,?,21171.640877040543,Volkswagen,1
+275,23,554.8245017721423,2000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,None,4,YES,0,0,YES,67284.98818339012,Honda,0
+276,39,1208.100417664999,0,FEMALE,PhD,Vehicle Theft,Rear Collision,Total Loss,None,4,YES,1,0,NO,70455.48154279172,Ford,1
+277,28,1347.2616998939247,2000000,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Minor Damage,None,1,YES,0,3,YES,55906.371452932326,Honda,1
+278,65,598.5629591425286,0,MALE,PhD,Multi-vehicle Collision,None,Trivial Damage,Other,2,NO,1,2,YES,90371.42519289118,Ford,1
+279,33,1663.2914250425158,0,MALE,High School,Multi-vehicle Collision,None,Minor Damage,Police,2,YES,0,3,YES,11188.381910788885,Toyota,0
+280,50,1179.9332521220413,5000000,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Total Loss,Police,1,YES,1,1,?,17794.433614481706,Honda,0
+281,26,1286.5854039913702,1000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Trivial Damage,None,3,YES,1,1,YES,42923.61595650954,BMW,0
+282,23,1161.1441204073421,1000000,MALE,PhD,Multi-vehicle Collision,None,Major Damage,Police,4,NO,1,1,YES,12758.602249900463,Toyota,0
+283,33,1101.144591312989,2000000,FEMALE,PhD,Single Vehicle Collision,None,Total Loss,Police,2,YES,2,3,YES,56672.984758036335,Volkswagen,0
+284,46,1339.460496962327,2000000,MALE,High School,Multi-vehicle Collision,None,Total Loss,Fire,1,NO,2,3,NO,39900.2066142815,Ford,0
+285,20,732.8603688960687,5000000,FEMALE,College,Parked Car,None,Major Damage,Police,4,YES,1,0,YES,28531.11987413825,Volkswagen,0
+286,37,772.8921957429067,5000000,MALE,Masters,Vehicle Theft,Rear Collision,Total Loss,Fire,3,YES,0,2,?,17081.982320461964,Honda,1
+287,53,1792.678431520276,5000000,FEMALE,PhD,Multi-vehicle Collision,None,Minor Damage,Police,3,YES,0,3,YES,33600.29001098621,Toyota,0
+288,36,1919.173193200449,0,FEMALE,PhD,Parked Car,Rear Collision,Major Damage,Other,4,NO,1,0,YES,60835.13914815096,Volkswagen,0
+289,43,1059.9639744196293,5000000,MALE,Masters,Multi-vehicle Collision,None,Total Loss,None,3,NO,2,3,NO,57620.94256785222,BMW,1
+290,20,906.1170097153306,5000000,FEMALE,High School,Multi-vehicle Collision,Front Collision,Major Damage,Fire,2,YES,0,0,YES,16446.03762100236,Honda,1
+291,36,1465.9993148585236,2000000,MALE,High School,Multi-vehicle Collision,Side Collision,Major Damage,None,2,?,2,0,?,12579.489092989277,Toyota,1
+292,37,1113.1012566471445,5000000,MALE,High School,Parked Car,Front Collision,Major Damage,Fire,2,NO,0,2,YES,2765.0085846263655,Volkswagen,0
+293,49,538.0795334905173,0,MALE,College,Vehicle Theft,None,Trivial Damage,Fire,3,NO,1,3,?,1341.3168200138334,Toyota,1
+294,24,734.2288960492856,0,MALE,College,Parked Car,None,Total Loss,Fire,2,YES,2,0,NO,87993.06252839655,Toyota,0
+295,69,1573.9583432710963,2000000,MALE,PhD,Vehicle Theft,None,Trivial Damage,Other,1,?,0,1,YES,4604.376714938453,Volkswagen,0
+296,58,1488.385912865227,5000000,FEMALE,High School,Multi-vehicle Collision,Front Collision,Total Loss,Police,2,YES,1,1,NO,73148.9888763373,Audi,0
+297,50,540.6439887552252,5000000,FEMALE,Masters,Single Vehicle Collision,None,Minor Damage,Fire,2,NO,1,1,YES,87211.3111148712,Ford,0
+298,57,832.9582428994241,0,MALE,PhD,Multi-vehicle Collision,Front Collision,Minor Damage,Other,3,NO,1,2,?,9895.979071389513,Honda,0
+299,56,846.6121948821071,5000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Minor Damage,Fire,2,YES,2,0,NO,43686.51224091846,Honda,0
+300,35,1507.8391153980926,5000000,MALE,PhD,Parked Car,Side Collision,Total Loss,Police,4,YES,2,2,YES,96234.06801911024,Honda,0
+301,57,529.5658066315463,5000000,FEMALE,College,Multi-vehicle Collision,Side Collision,Major Damage,Fire,1,?,1,3,?,83430.45218630615,Toyota,0
+302,18,656.1628729768607,1000000,FEMALE,PhD,Parked Car,Front Collision,Major Damage,Other,3,?,2,3,NO,49021.43278259972,Volkswagen,0
+303,28,1699.874128059784,2000000,FEMALE,College,Parked Car,Rear Collision,Trivial Damage,Police,1,NO,0,0,YES,76280.85416787614,Ford,1
+304,45,767.8169930815004,1000000,FEMALE,PhD,Parked Car,Front Collision,Trivial Damage,Other,4,?,1,1,NO,83354.42468072321,BMW,0
+305,74,1479.119161777812,2000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,3,?,1,0,YES,34867.893622553056,Honda,0
+306,42,857.2741715700897,0,MALE,Masters,Parked Car,None,Trivial Damage,Police,3,NO,2,0,?,89226.0763953091,Volkswagen,0
+307,67,649.1620891390178,5000000,FEMALE,High School,Parked Car,Rear Collision,Total Loss,None,2,NO,1,0,?,47100.284635747965,Ford,1
+308,40,864.7582864991812,2000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Total Loss,None,1,NO,0,2,NO,52827.955619527114,Ford,1
+309,48,1583.4003977834886,1000000,MALE,PhD,Parked Car,Rear Collision,Trivial Damage,None,4,NO,2,3,NO,99970.79301840092,Audi,0
+310,47,1783.5447021594287,5000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,4,YES,2,0,YES,84345.96631860091,Volkswagen,0
+311,59,1745.3297968504874,0,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Fire,3,NO,1,0,?,36240.8235767207,Honda,0
+312,52,1095.7752944276822,2000000,MALE,Masters,Vehicle Theft,None,Trivial Damage,Other,2,NO,1,0,YES,1133.5250876227246,Toyota,1
+313,24,1502.1277048559691,2000000,MALE,Masters,Vehicle Theft,None,Minor Damage,Other,3,NO,1,2,?,62654.789972010076,Ford,1
+314,33,807.4764431237315,2000000,FEMALE,PhD,Parked Car,None,Minor Damage,Other,3,?,2,2,NO,70420.95127019797,Ford,1
+315,43,939.7215953915199,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Trivial Damage,None,3,NO,1,2,YES,65115.18874532363,BMW,0
+316,65,1844.5037277816796,1000000,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,Police,3,YES,0,0,YES,96789.44888120498,Audi,0
+317,74,519.502885266104,1000000,MALE,High School,Parked Car,Front Collision,Minor Damage,None,4,YES,1,1,?,86310.8056304812,Ford,1
+318,69,628.2627962817021,2000000,FEMALE,High School,Single Vehicle Collision,None,Total Loss,Fire,4,NO,1,1,?,44938.28614874679,Ford,0
+319,66,811.829382719041,0,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Major Damage,Police,3,YES,2,1,?,6379.462998490858,Toyota,0
+320,19,539.7983058107295,0,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,Other,3,?,1,3,NO,47658.27107324949,Toyota,0
+321,18,772.153152634696,1000000,MALE,PhD,Parked Car,Rear Collision,Trivial Damage,None,2,NO,2,0,YES,68955.47759420611,BMW,1
+322,65,1374.5623414545382,0,MALE,Masters,Parked Car,Front Collision,Major Damage,None,3,YES,1,1,?,60810.20984187776,Volkswagen,0
+323,29,1132.136825888747,1000000,FEMALE,College,Multi-vehicle Collision,None,Minor Damage,Fire,4,YES,0,1,NO,53859.8930643174,BMW,0
+324,22,1839.0075666154623,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Minor Damage,Fire,1,NO,0,1,?,46935.013905722604,BMW,0
+325,54,1726.1653426076614,1000000,FEMALE,College,Parked Car,Front Collision,Major Damage,None,4,YES,2,0,YES,29446.811115435892,Toyota,1
+326,49,1012.726027546814,1000000,MALE,High School,Multi-vehicle Collision,Front Collision,Total Loss,Fire,2,NO,2,1,?,27806.941496290463,Volkswagen,0
+327,72,889.1351501469387,2000000,MALE,College,Single Vehicle Collision,None,Minor Damage,Other,4,YES,1,1,YES,50073.12474468761,Toyota,0
+328,26,1069.5386122509003,0,MALE,Masters,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,1,?,1,0,NO,16144.254328321937,Audi,0
+329,58,1385.4424137722117,1000000,MALE,High School,Multi-vehicle Collision,Side Collision,Major Damage,Fire,3,YES,0,3,NO,34134.47381512268,Honda,1
+330,52,902.0954612343144,1000000,FEMALE,Masters,Multi-vehicle Collision,None,Trivial Damage,None,1,YES,1,2,?,32465.52954353895,Honda,1
+331,36,1436.223361773701,2000000,FEMALE,Masters,Parked Car,Rear Collision,Major Damage,None,3,NO,0,1,YES,58754.56687826167,Audi,1
+332,65,1114.1174782868607,0,MALE,High School,Single Vehicle Collision,Front Collision,Minor Damage,Police,3,YES,2,2,YES,6761.561806266156,Honda,0
+333,33,1328.0707712779704,1000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Total Loss,Police,4,NO,1,3,YES,82983.901158483,Volkswagen,1
+334,20,1154.189793702975,2000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,None,4,?,2,3,?,56281.60020040177,Toyota,0
+335,37,941.6986393128765,1000000,MALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Fire,4,NO,1,1,YES,67115.58540951594,Honda,0
+336,41,1922.6799604432351,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,2,NO,0,0,YES,70339.08098556734,Volkswagen,0
+337,71,1645.4086912396413,2000000,MALE,Masters,Vehicle Theft,None,Minor Damage,Police,4,YES,2,3,YES,29219.265270569394,Toyota,0
+338,73,710.1697636496788,0,MALE,Masters,Parked Car,None,Trivial Damage,Police,2,?,2,2,YES,47090.119581748164,Volkswagen,1
+339,50,1802.7019638468691,0,MALE,PhD,Single Vehicle Collision,Front Collision,Minor Damage,Police,4,NO,1,2,?,95628.97099137976,Audi,0
+340,41,1231.1467973742706,0,MALE,Masters,Vehicle Theft,None,Trivial Damage,Other,3,YES,2,2,?,76693.8532758818,BMW,0
+341,69,1841.8283403411372,0,FEMALE,Masters,Single Vehicle Collision,Front Collision,Major Damage,Other,2,YES,0,2,YES,96958.73183479621,Audi,0
+342,28,1699.7828839209728,1000000,MALE,High School,Single Vehicle Collision,None,Trivial Damage,Police,1,NO,2,3,YES,74650.8090801142,Honda,0
+343,66,1137.8202567038502,1000000,MALE,High School,Vehicle Theft,Front Collision,Total Loss,Fire,2,YES,2,1,NO,17642.453956880887,Toyota,0
+344,25,533.7039624801761,0,FEMALE,Masters,Single Vehicle Collision,None,Minor Damage,Police,2,NO,1,1,NO,6547.134796083155,Volkswagen,0
+345,53,903.0160390774191,0,FEMALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Other,1,NO,2,2,YES,57808.3775282944,Honda,0
+346,55,1312.4513219913003,0,FEMALE,College,Parked Car,Rear Collision,Major Damage,Fire,2,NO,1,1,YES,35845.5466422907,Honda,0
+347,57,1450.217329739221,1000000,MALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Other,3,?,1,2,NO,27618.245222803205,BMW,0
+348,37,886.8315281498035,0,FEMALE,College,Vehicle Theft,Rear Collision,Total Loss,Fire,4,NO,2,2,NO,80740.37854289921,Honda,1
+349,52,709.0341111092362,0,MALE,PhD,Multi-vehicle Collision,Rear Collision,Trivial Damage,Other,1,YES,0,0,YES,36762.62738148654,BMW,0
+350,65,1752.3953551989487,5000000,MALE,High School,Single Vehicle Collision,Front Collision,Major Damage,Fire,4,?,1,3,?,31768.39687645696,Toyota,1
+351,42,1976.6032710553282,5000000,MALE,Masters,Parked Car,Rear Collision,Total Loss,Fire,3,YES,2,3,?,85013.76055758414,Toyota,1
+352,52,1288.5352734540288,0,FEMALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,Fire,1,?,1,2,YES,84644.10491499737,Volkswagen,1
+353,42,757.5189287724552,2000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Fire,4,?,0,3,YES,35701.02711173015,BMW,0
+354,46,908.4609897790534,0,FEMALE,College,Multi-vehicle Collision,None,Total Loss,None,4,?,0,1,NO,83266.62022849802,Audi,0
+355,35,527.5860148212001,5000000,FEMALE,College,Single Vehicle Collision,Side Collision,Trivial Damage,Other,3,?,1,2,NO,85092.77118423278,Toyota,1
+356,63,1871.4482098407484,2000000,FEMALE,College,Parked Car,None,Trivial Damage,Other,4,YES,0,0,?,42450.66044946366,Volkswagen,0
+357,35,676.6266243352118,2000000,MALE,High School,Parked Car,Rear Collision,Major Damage,None,3,NO,2,1,YES,6740.665707896239,Audi,0
+358,19,1364.7747132713803,0,MALE,College,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,2,YES,2,0,NO,258.3059821873761,Toyota,0
+359,71,911.0828310308091,5000000,MALE,High School,Single Vehicle Collision,Rear Collision,Total Loss,Fire,3,NO,1,0,?,52376.9170426106,Toyota,0
+360,52,1331.2670037736902,5000000,MALE,PhD,Parked Car,Side Collision,Trivial Damage,Other,2,YES,0,3,?,34473.141787698536,Volkswagen,1
+361,33,1477.1305825277964,2000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Major Damage,None,1,?,2,3,?,99713.47622642077,Volkswagen,0
+362,58,1744.6127055608024,0,FEMALE,High School,Single Vehicle Collision,None,Minor Damage,Fire,4,?,2,2,NO,77263.85886276569,Ford,0
+363,53,809.6319076409047,1000000,MALE,Masters,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,3,NO,2,3,NO,76151.4180894062,Honda,0
+364,50,516.4937429877207,1000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,Fire,3,NO,1,0,YES,95528.75255190564,Honda,0
+365,21,705.3284451032109,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Major Damage,Police,4,YES,1,0,YES,88783.66734954275,Audi,0
+366,50,1850.0279627721577,1000000,MALE,High School,Parked Car,Rear Collision,Trivial Damage,None,4,NO,2,1,?,31886.929197693233,Honda,0
+367,31,1810.8351163437728,5000000,MALE,College,Single Vehicle Collision,Rear Collision,Total Loss,Fire,1,YES,2,0,?,16682.12343822725,Audi,0
+368,38,1396.1196532554625,5000000,FEMALE,College,Parked Car,Rear Collision,Minor Damage,Police,1,NO,0,2,NO,74614.63728004167,Toyota,0
+369,65,1400.7752906504802,5000000,FEMALE,Masters,Single Vehicle Collision,None,Total Loss,None,3,NO,0,2,NO,37889.56197891902,Ford,1
+370,37,1497.5550118193833,1000000,MALE,College,Parked Car,Front Collision,Minor Damage,Fire,1,NO,0,3,YES,47369.94789793255,Ford,0
+371,73,763.0569179351744,5000000,MALE,Masters,Parked Car,Rear Collision,Minor Damage,Other,2,?,1,3,YES,63076.73335435521,Toyota,0
+372,25,1871.6179188874396,2000000,MALE,PhD,Single Vehicle Collision,Side Collision,Total Loss,Police,1,?,2,3,YES,90796.48042583054,Volkswagen,0
+373,24,1128.1557873381098,0,FEMALE,High School,Single Vehicle Collision,Side Collision,Major Damage,Police,1,YES,1,2,NO,41966.8665917295,BMW,0
+374,20,1074.7077923742463,0,MALE,College,Parked Car,None,Trivial Damage,Fire,3,NO,2,0,?,78353.3573329142,BMW,1
+375,34,1278.3765579242563,5000000,MALE,High School,Vehicle Theft,Side Collision,Minor Damage,Fire,2,YES,0,3,YES,26907.14514833828,Honda,1
+376,50,570.4489501625826,0,FEMALE,College,Multi-vehicle Collision,Rear Collision,Major Damage,Police,1,NO,0,1,YES,69827.381913269,Volkswagen,0
+377,65,749.4250531341191,1000000,FEMALE,High School,Vehicle Theft,Side Collision,Minor Damage,Other,2,?,0,3,NO,257.7841656833957,Audi,0
+378,29,1607.0504246395556,1000000,FEMALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Other,2,?,0,2,YES,87163.5706277144,Ford,0
+379,68,624.1980018876897,0,FEMALE,College,Single Vehicle Collision,Side Collision,Minor Damage,None,2,NO,2,3,?,3134.9200374508036,Honda,0
+380,39,1404.7281641995824,1000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,4,NO,0,0,NO,71304.10010078216,Toyota,0
+381,72,868.0236645219815,0,MALE,College,Vehicle Theft,None,Trivial Damage,Other,4,?,2,3,YES,4721.193107202261,Volkswagen,1
+382,39,1083.9434210629647,0,MALE,College,Single Vehicle Collision,None,Minor Damage,None,4,?,2,2,YES,26697.945369460944,Ford,0
+383,63,933.0406051560499,0,FEMALE,College,Vehicle Theft,Front Collision,Minor Damage,Other,4,YES,1,2,NO,49770.52011529965,Audi,1
+384,47,1033.5090746974238,5000000,FEMALE,College,Vehicle Theft,Front Collision,Trivial Damage,Fire,3,?,0,1,NO,42051.874666289,Audi,0
+385,55,1578.5688577763683,0,FEMALE,College,Single Vehicle Collision,None,Major Damage,None,1,NO,0,2,YES,19264.427848640957,BMW,0
+386,55,945.6825734347625,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,None,4,YES,1,1,?,33448.109679752815,Honda,0
+387,62,1349.6069604453457,0,FEMALE,High School,Single Vehicle Collision,Rear Collision,Trivial Damage,None,3,NO,2,0,NO,72797.86636909061,Toyota,0
+388,68,1214.0756032986496,0,MALE,Masters,Multi-vehicle Collision,Side Collision,Minor Damage,Other,1,YES,0,2,?,66958.78354870687,Ford,0
+389,71,1495.5067480439723,0,MALE,College,Vehicle Theft,None,Minor Damage,Fire,4,NO,2,3,YES,7274.276918015178,Audi,0
+390,25,1905.244608987137,1000000,MALE,Masters,Single Vehicle Collision,Front Collision,Major Damage,None,1,?,1,0,?,74756.85097473135,Ford,0
+391,44,1598.8581458153753,5000000,MALE,College,Parked Car,Rear Collision,Total Loss,Police,4,NO,2,3,YES,5399.283531583133,Toyota,0
+392,44,822.4105678861351,5000000,FEMALE,College,Vehicle Theft,None,Trivial Damage,Fire,3,YES,0,3,YES,54338.34627106846,Ford,0
+393,51,546.774702591927,0,MALE,High School,Parked Car,Front Collision,Trivial Damage,Police,2,NO,2,3,YES,26080.268529414847,Honda,0
+394,38,893.3960664497376,0,FEMALE,PhD,Multi-vehicle Collision,None,Total Loss,Police,2,YES,2,0,YES,58810.2437432259,BMW,0
+395,47,1392.6168960503824,1000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,None,1,NO,0,0,?,26206.706754496096,Ford,0
+396,50,577.1387202263755,1000000,FEMALE,High School,Parked Car,None,Total Loss,None,3,?,0,2,YES,98497.30116562052,Volkswagen,0
+397,45,1244.5493708018544,1000000,MALE,Masters,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,2,?,2,3,YES,31041.845554380434,BMW,0
+398,64,1395.2642733753337,5000000,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,Other,4,NO,2,1,?,24271.86750388215,Toyota,0
+399,50,1001.3658362254412,5000000,MALE,High School,Parked Car,Side Collision,Trivial Damage,Other,2,NO,1,2,NO,27918.682562443064,BMW,0
+400,22,1656.3683056187328,5000000,MALE,High School,Parked Car,None,Total Loss,Fire,1,NO,0,0,?,89657.6384402036,Ford,1
+401,65,659.8973797006577,0,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,Other,1,YES,2,1,?,63658.26098406754,Ford,0
+402,36,612.7066726037132,5000000,FEMALE,Masters,Single Vehicle Collision,None,Minor Damage,Police,3,NO,0,0,?,73095.34133233556,Volkswagen,0
+403,21,1592.283134305405,2000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Minor Damage,Other,1,NO,1,1,YES,91809.2499584256,Audi,1
+404,52,1243.2369743092977,2000000,MALE,College,Parked Car,Front Collision,Total Loss,None,2,YES,2,2,YES,91196.06123601625,Volkswagen,0
+405,66,1532.603594641604,1000000,FEMALE,Masters,Parked Car,Side Collision,Trivial Damage,Other,2,?,2,1,YES,73920.69007321488,Ford,0
+406,34,1152.2410079056194,5000000,MALE,Masters,Parked Car,None,Major Damage,Fire,2,NO,2,2,NO,19862.660441248157,BMW,1
+407,61,869.6030498586601,2000000,FEMALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Fire,2,NO,0,0,YES,84352.99473543305,Volkswagen,0
+408,45,1728.6534765112997,1000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,3,?,1,1,NO,20457.225815687267,Volkswagen,1
+409,47,1699.1238184534689,5000000,MALE,College,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,4,?,0,3,YES,74315.59152843335,Audi,0
+410,46,1542.0447062816402,0,MALE,High School,Single Vehicle Collision,Side Collision,Trivial Damage,Other,4,YES,2,3,?,68591.74634783294,Ford,0
+411,63,908.217705844944,2000000,MALE,PhD,Vehicle Theft,Front Collision,Major Damage,None,3,NO,1,0,YES,75912.99612903061,Ford,1
+412,70,1385.3460003036307,0,MALE,PhD,Multi-vehicle Collision,Side Collision,Total Loss,Fire,1,NO,2,1,NO,53315.29950331019,Toyota,0
+413,23,1041.4608454100403,5000000,MALE,Masters,Parked Car,None,Trivial Damage,Police,4,YES,2,3,NO,63908.74560669704,Audi,0
+414,52,637.3731099899512,2000000,MALE,PhD,Vehicle Theft,Front Collision,Total Loss,Other,1,?,0,2,YES,95336.6760353821,Toyota,0
+415,58,1875.9703631933642,5000000,FEMALE,PhD,Vehicle Theft,Side Collision,Major Damage,Police,4,YES,2,1,?,10198.750558004069,Toyota,0
+416,54,705.2279463784421,0,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,1,?,1,1,YES,30953.842750683838,Toyota,0
+417,41,1925.3560307312036,2000000,MALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Fire,3,YES,2,3,YES,61174.565608528406,Honda,0
+418,46,1169.0086594369336,0,FEMALE,Masters,Vehicle Theft,Side Collision,Total Loss,Police,2,?,2,2,YES,96409.00760013578,Toyota,0
+419,66,777.6993932579295,5000000,MALE,College,Multi-vehicle Collision,Side Collision,Major Damage,Other,1,YES,0,2,?,9647.887321493854,Volkswagen,0
+420,63,1312.851421067537,5000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Major Damage,Fire,2,?,1,2,NO,2352.667230855634,BMW,0
+421,70,1809.4187538146125,0,FEMALE,High School,Vehicle Theft,None,Major Damage,None,1,?,0,1,?,5669.384887185768,Volkswagen,0
+422,48,1598.3373296143418,2000000,MALE,PhD,Parked Car,Rear Collision,Total Loss,Fire,1,?,2,0,NO,5335.328077473761,Volkswagen,0
+423,52,1709.8417217921747,0,MALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,Other,1,?,0,1,NO,90790.8041919627,Ford,1
+424,50,1488.175050066076,5000000,MALE,High School,Vehicle Theft,None,Trivial Damage,Fire,1,?,0,1,NO,72153.66500258908,Honda,0
+425,69,1538.4148467767786,0,FEMALE,High School,Vehicle Theft,None,Minor Damage,Police,1,NO,0,3,?,67742.9259830082,Toyota,0
+426,38,1773.793477347979,5000000,MALE,College,Parked Car,Front Collision,Total Loss,Fire,2,?,0,0,YES,52305.02474415477,Ford,1
+427,49,874.5020132887789,0,FEMALE,Masters,Vehicle Theft,Rear Collision,Total Loss,Fire,1,NO,2,2,YES,78217.06643551798,Audi,1
+428,40,1234.1374454647107,2000000,MALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Other,2,?,2,3,YES,15649.23447688292,Audi,0
+429,50,831.8141627294033,2000000,FEMALE,Masters,Single Vehicle Collision,None,Total Loss,Police,3,NO,1,1,YES,39254.9248598649,Ford,1
+430,20,1981.5020119949704,0,FEMALE,College,Single Vehicle Collision,None,Major Damage,Other,4,NO,0,0,YES,49051.42465135791,BMW,0
+431,35,1916.0890095299198,0,MALE,College,Single Vehicle Collision,None,Major Damage,Fire,1,YES,0,2,?,11129.908817904952,Ford,1
+432,42,559.1402170527589,2000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Major Damage,None,4,?,1,2,?,42009.419562817944,Ford,0
+433,59,1558.3627587735327,5000000,FEMALE,College,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,2,YES,0,1,?,31718.527748335775,Honda,0
+434,48,1887.8724761234987,2000000,MALE,College,Single Vehicle Collision,Side Collision,Major Damage,Other,3,YES,1,2,?,3654.6563647669177,Audi,0
+435,71,770.8630176910003,5000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Total Loss,None,3,?,2,2,?,13759.8667326506,Audi,1
+436,20,1351.9178458289443,0,MALE,PhD,Multi-vehicle Collision,None,Trivial Damage,Other,3,YES,1,0,?,76427.27863443043,Toyota,0
+437,57,1873.2324463820628,0,MALE,Masters,Parked Car,Front Collision,Trivial Damage,Other,4,?,0,3,?,1901.9871595139812,Volkswagen,0
+438,63,550.9189678786983,5000000,MALE,High School,Vehicle Theft,None,Major Damage,Police,2,YES,1,0,YES,93431.90457972647,Ford,0
+439,41,1546.1304008702598,0,MALE,Masters,Vehicle Theft,Side Collision,Total Loss,None,1,?,2,3,NO,8733.820781479018,Ford,1
+440,67,946.0235110588262,5000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Fire,1,?,0,3,?,79943.88561092547,BMW,1
+441,49,1886.5942930647957,1000000,FEMALE,College,Parked Car,Rear Collision,Minor Damage,Other,2,?,2,3,NO,89871.79244025273,Audi,0
+442,64,1956.5873677480517,2000000,FEMALE,High School,Multi-vehicle Collision,None,Total Loss,Fire,4,NO,2,2,?,94119.44492655966,BMW,0
+443,39,1916.399733670151,1000000,MALE,Masters,Single Vehicle Collision,Rear Collision,Major Damage,Police,1,YES,1,0,?,86760.95464724766,Honda,0
+444,40,1211.3213249861956,5000000,FEMALE,Masters,Parked Car,Rear Collision,Trivial Damage,Police,2,NO,2,2,YES,28826.248938601777,Toyota,0
+445,19,1793.0639764839702,2000000,FEMALE,High School,Parked Car,Side Collision,Total Loss,None,1,YES,0,1,NO,33375.40442071385,BMW,1
+446,44,1766.8240978026056,5000000,MALE,PhD,Parked Car,Front Collision,Minor Damage,Police,3,YES,2,0,YES,42711.915291146586,Audi,0
+447,59,978.6507098648834,2000000,MALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,Police,1,YES,2,3,YES,14015.739271769373,Honda,0
+448,19,1743.373211226016,2000000,FEMALE,College,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,4,NO,1,2,NO,2325.0182612156636,Ford,0
+449,43,555.511452073239,2000000,MALE,Masters,Vehicle Theft,Side Collision,Major Damage,Police,2,YES,2,2,YES,86925.24926667535,Honda,0
+450,34,1394.4048177230795,2000000,MALE,PhD,Vehicle Theft,None,Minor Damage,Police,4,NO,1,0,?,55457.458749424586,Volkswagen,0
+451,57,845.0132559315546,5000000,MALE,High School,Parked Car,Front Collision,Total Loss,Other,2,?,1,0,?,60911.42192360381,BMW,0
+452,50,680.8503286659183,2000000,MALE,College,Parked Car,Rear Collision,Total Loss,Police,3,YES,0,3,?,92706.14863429776,Audi,0
+453,26,615.4298024438137,2000000,FEMALE,PhD,Multi-vehicle Collision,Front Collision,Minor Damage,Other,2,YES,0,3,?,66545.50579355021,BMW,0
+454,60,1544.4331638172096,1000000,MALE,College,Vehicle Theft,Front Collision,Total Loss,Police,1,?,0,1,?,69116.26508354736,Ford,0
+455,71,1009.8124456520992,0,MALE,PhD,Parked Car,None,Minor Damage,Police,1,?,0,3,YES,78718.16797883055,Ford,0
+456,65,1587.1501572931422,0,MALE,PhD,Vehicle Theft,Side Collision,Minor Damage,None,3,YES,1,2,YES,11723.210140754638,Audi,0
+457,56,598.0345111984136,1000000,MALE,Masters,Vehicle Theft,None,Trivial Damage,None,2,?,2,1,?,36080.19910605777,Volkswagen,1
+458,46,972.9355067459155,1000000,MALE,College,Parked Car,Side Collision,Major Damage,Other,3,NO,0,1,?,96823.9719775663,Toyota,0
+459,59,1309.2369385630059,5000000,MALE,High School,Multi-vehicle Collision,Front Collision,Major Damage,Police,1,NO,0,1,YES,92300.7148022506,Honda,0
+460,72,1686.0847472584453,5000000,MALE,Masters,Parked Car,Rear Collision,Trivial Damage,Fire,4,YES,0,0,NO,88419.12210138746,Honda,0
+461,43,978.1287543981049,5000000,MALE,Masters,Parked Car,None,Trivial Damage,None,3,NO,2,3,YES,45263.64218286335,Ford,0
+462,52,1438.8370646555136,1000000,FEMALE,High School,Vehicle Theft,Side Collision,Major Damage,Fire,4,NO,0,1,YES,85733.57606332189,BMW,0
+463,67,1828.9666223542806,1000000,MALE,Masters,Parked Car,Front Collision,Minor Damage,None,4,YES,2,0,YES,4934.748606381984,BMW,0
+464,42,1423.7947822734568,2000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Minor Damage,None,2,?,1,0,YES,14936.890683286034,Volkswagen,0
+465,41,849.4392121304506,5000000,MALE,PhD,Parked Car,Side Collision,Major Damage,Police,3,YES,1,1,YES,41455.37307855701,Toyota,0
+466,30,536.6011723348071,5000000,MALE,College,Multi-vehicle Collision,Side Collision,Minor Damage,None,4,NO,1,1,NO,48390.86746154443,BMW,0
+467,24,1805.1483108513949,5000000,MALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,4,YES,2,2,?,26424.3646367336,Honda,1
+468,74,531.9041162755807,0,MALE,High School,Vehicle Theft,Rear Collision,Minor Damage,None,2,YES,0,1,?,35712.01941769397,BMW,1
+469,53,1812.052509026299,2000000,FEMALE,College,Single Vehicle Collision,Rear Collision,Minor Damage,Other,2,NO,0,2,NO,16361.33249243434,Toyota,0
+470,62,1293.405701040818,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,Police,1,NO,0,1,?,48964.48976841913,Honda,0
+471,37,1908.6015477693443,5000000,MALE,High School,Vehicle Theft,Side Collision,Total Loss,Police,4,YES,0,1,?,79404.94495749933,BMW,0
+472,18,1698.174853660498,5000000,FEMALE,High School,Parked Car,Front Collision,Total Loss,Other,1,NO,0,3,?,66169.90332676444,Honda,0
+473,25,1996.9011658000063,0,FEMALE,College,Vehicle Theft,Side Collision,Minor Damage,Other,4,NO,2,1,NO,10868.445511817574,Ford,0
+474,63,1026.0677231775653,0,MALE,PhD,Multi-vehicle Collision,Rear Collision,Major Damage,Other,1,NO,1,1,NO,48809.40217933193,Ford,1
+475,33,1650.7824333966903,1000000,FEMALE,High School,Single Vehicle Collision,Rear Collision,Trivial Damage,None,2,NO,0,2,?,69794.87363969452,Volkswagen,0
+476,31,1102.8963704138632,2000000,FEMALE,PhD,Vehicle Theft,Front Collision,Minor Damage,Police,3,NO,1,2,?,53036.54012573873,Ford,1
+477,29,1219.8134304558632,1000000,FEMALE,PhD,Parked Car,Side Collision,Major Damage,Other,2,NO,2,3,?,39228.39209390134,BMW,0
+478,68,1441.2581948275551,2000000,MALE,PhD,Vehicle Theft,None,Minor Damage,None,1,?,2,1,YES,62229.25068625943,Toyota,1
+479,40,1810.515671279508,0,MALE,College,Single Vehicle Collision,None,Trivial Damage,Other,1,YES,0,1,YES,96867.00266349752,Honda,0
+480,32,1976.1252037989427,5000000,MALE,Masters,Vehicle Theft,Rear Collision,Minor Damage,Fire,3,NO,2,2,YES,9581.300185631191,Audi,0
+481,45,1652.4101207967774,1000000,FEMALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Fire,4,YES,1,0,NO,39062.60446868131,Ford,0
+482,51,1126.6501732510005,5000000,MALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Police,1,?,0,0,?,40719.92471930495,Ford,0
+483,19,1132.0355034156053,1000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,None,1,NO,0,0,NO,57739.03431579027,Audi,0
+484,49,1606.3734523833373,0,MALE,College,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,1,YES,1,2,NO,15302.242728003597,Audi,0
+485,40,858.1657186524535,0,MALE,PhD,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,3,NO,0,2,NO,17746.638684059908,BMW,0
+486,39,665.7111696970919,0,FEMALE,PhD,Vehicle Theft,Side Collision,Total Loss,None,2,NO,0,0,?,28607.60246118568,Honda,0
+487,68,1031.9332364611648,1000000,MALE,College,Single Vehicle Collision,Side Collision,Minor Damage,Other,1,NO,1,0,YES,95591.4173225251,Ford,1
+488,42,930.8584874811227,2000000,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Minor Damage,None,3,NO,0,1,?,73437.44726496717,Toyota,0
+489,39,944.4621806839851,1000000,FEMALE,PhD,Parked Car,Side Collision,Major Damage,Other,1,NO,0,2,?,66203.16083898117,BMW,0
+490,39,850.4116265748648,2000000,MALE,PhD,Vehicle Theft,None,Major Damage,Fire,4,NO,1,2,NO,81714.0729706868,BMW,0
+491,66,563.1397844545428,1000000,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,3,NO,2,0,NO,12844.889244777625,Toyota,1
+492,69,526.8109021001208,1000000,MALE,College,Vehicle Theft,Side Collision,Minor Damage,Fire,1,?,1,0,NO,85947.3486904028,Toyota,0
+493,59,1981.5835846040472,0,MALE,High School,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,3,?,0,3,YES,59523.788117361655,Volkswagen,0
+494,23,1141.6597006037937,5000000,FEMALE,Masters,Parked Car,Front Collision,Total Loss,Police,1,NO,1,2,YES,33599.36784514765,Toyota,0
+495,32,1076.4899707395225,5000000,MALE,High School,Single Vehicle Collision,Rear Collision,Major Damage,Police,2,NO,0,3,YES,81603.94004899447,Audi,1
+496,71,1519.4709240396046,2000000,FEMALE,High School,Parked Car,Rear Collision,Trivial Damage,None,1,?,0,1,?,80276.19698142755,Ford,1
+497,60,827.3808317975963,5000000,MALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Fire,3,?,1,3,NO,84586.28731350104,Volkswagen,0
+498,54,1924.941775925338,1000000,MALE,PhD,Vehicle Theft,None,Major Damage,Fire,4,?,0,0,?,11640.238220687517,Audi,0
+499,50,1679.517521623328,1000000,MALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,None,4,NO,2,2,YES,96939.18837507803,Volkswagen,0
+500,25,634.1165034683893,0,MALE,High School,Parked Car,Front Collision,Trivial Damage,Police,4,YES,0,2,NO,95966.65276359415,Ford,0
+501,70,1126.3711636773926,0,MALE,College,Parked Car,Rear Collision,Major Damage,None,1,YES,1,3,YES,35811.21758562398,Volkswagen,0
+502,61,1818.677461343247,5000000,FEMALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Police,2,YES,2,3,NO,6682.812419370773,Audi,0
+503,61,1917.0980334371154,2000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Total Loss,Fire,1,YES,2,1,NO,16788.86137993169,Honda,1
+504,22,1201.1022668748046,5000000,FEMALE,College,Parked Car,Side Collision,Major Damage,Other,4,NO,0,1,?,99283.79946192523,Ford,0
+505,56,1420.1170838160615,5000000,FEMALE,PhD,Vehicle Theft,Side Collision,Trivial Damage,Police,3,YES,1,0,?,56344.99302284914,BMW,0
+506,21,750.5509191381128,5000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Fire,4,?,0,0,YES,35726.5177027226,Ford,0
+507,23,1986.7529392054648,5000000,FEMALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,Fire,3,?,0,0,?,28891.449115618878,Ford,0
+508,62,847.5075520751651,1000000,MALE,College,Multi-vehicle Collision,None,Minor Damage,Other,2,YES,1,3,?,25773.47435756366,Ford,1
+509,49,1914.0976612026884,2000000,MALE,Masters,Single Vehicle Collision,Front Collision,Major Damage,Fire,3,?,1,3,?,66448.86122894275,Honda,0
+510,69,1474.4699734885526,1000000,FEMALE,High School,Vehicle Theft,None,Major Damage,Fire,1,NO,0,2,NO,41996.84436881663,Audi,0
+511,47,1411.6051923182886,2000000,FEMALE,PhD,Parked Car,Rear Collision,Major Damage,Police,1,YES,2,0,?,96544.5288669243,BMW,0
+512,64,1269.0327665247628,0,MALE,High School,Parked Car,Side Collision,Minor Damage,Police,1,YES,0,3,YES,68415.9187614716,Audi,0
+513,52,846.0047175766381,5000000,MALE,High School,Parked Car,Rear Collision,Total Loss,Other,3,NO,2,2,NO,79225.25464579122,Volkswagen,1
+514,72,764.7920480082623,1000000,MALE,Masters,Single Vehicle Collision,Rear Collision,Minor Damage,Other,1,?,0,0,NO,29344.88070345768,Volkswagen,0
+515,57,830.7293136052631,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Trivial Damage,Fire,1,NO,1,1,?,8010.7222699517215,Volkswagen,1
+516,69,779.6573932163817,0,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Minor Damage,Police,1,NO,2,1,NO,48833.50145444991,Audi,0
+517,33,1669.37671035013,0,FEMALE,PhD,Vehicle Theft,Side Collision,Trivial Damage,Other,2,?,1,3,YES,31526.696499968104,Toyota,1
+518,30,1025.1878887500952,5000000,MALE,PhD,Multi-vehicle Collision,Rear Collision,Total Loss,Other,3,NO,1,2,YES,20288.108184291574,Honda,0
+519,67,586.7640148450946,2000000,MALE,High School,Single Vehicle Collision,Rear Collision,Major Damage,None,3,?,1,1,NO,95268.94886700605,Toyota,1
+520,59,1953.653945211217,1000000,FEMALE,College,Single Vehicle Collision,Front Collision,Major Damage,Other,4,?,1,2,?,44454.42261276882,Volkswagen,0
+521,47,1825.6788274451385,5000000,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,3,NO,1,2,?,17553.388345673684,Honda,0
+522,36,1891.6284247928195,1000000,MALE,Masters,Multi-vehicle Collision,Rear Collision,Major Damage,Police,2,?,0,1,NO,19945.200202845797,Audi,0
+523,34,1992.361733969653,0,MALE,High School,Multi-vehicle Collision,None,Total Loss,Other,3,NO,2,2,YES,28142.90327221294,Volkswagen,0
+524,73,760.8428738292309,1000000,MALE,Masters,Vehicle Theft,Rear Collision,Major Damage,None,2,?,0,1,NO,99931.6951921523,Audi,0
+525,36,1094.3630283539883,1000000,MALE,Masters,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,2,YES,0,3,?,26874.34890190777,Honda,0
+526,45,1637.357713556137,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,Other,3,?,0,0,?,32947.30027738752,Audi,1
+527,72,1544.0309270806883,1000000,MALE,College,Single Vehicle Collision,None,Trivial Damage,None,4,?,1,0,NO,65966.87998560174,Audi,0
+528,43,730.8438595097825,5000000,MALE,High School,Parked Car,Rear Collision,Minor Damage,Other,1,NO,0,3,YES,29466.7415033888,BMW,1
+529,54,1723.7496874859266,0,MALE,College,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,1,?,2,1,NO,21658.844680863367,Toyota,1
+530,43,836.660857754991,5000000,FEMALE,High School,Vehicle Theft,None,Total Loss,Police,3,YES,0,1,YES,15947.85494629491,Toyota,0
+531,70,835.7264222339346,5000000,FEMALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Police,3,YES,1,1,YES,31336.99823627644,Toyota,0
+532,40,1305.4616343401203,2000000,MALE,High School,Vehicle Theft,Side Collision,Minor Damage,Fire,2,?,2,1,NO,10680.977393914474,Ford,0
+533,26,1389.4099022625546,1000000,MALE,PhD,Parked Car,Rear Collision,Total Loss,Other,3,?,2,3,NO,1962.7939828368112,BMW,0
+534,29,1370.1293117567168,0,MALE,High School,Single Vehicle Collision,Rear Collision,Major Damage,Fire,2,YES,2,0,YES,80483.70556373426,Volkswagen,0
+535,70,637.2302560966323,5000000,FEMALE,Masters,Vehicle Theft,Side Collision,Minor Damage,Police,4,NO,2,2,YES,13875.704747216198,Volkswagen,1
+536,18,1816.1912939455706,0,FEMALE,College,Single Vehicle Collision,Front Collision,Minor Damage,None,3,YES,0,2,YES,77620.08729654271,Volkswagen,0
+537,18,898.4000638830591,2000000,FEMALE,PhD,Parked Car,None,Trivial Damage,Other,1,YES,1,0,YES,79774.49365076731,Toyota,0
+538,64,694.2723819242062,1000000,MALE,High School,Multi-vehicle Collision,None,Major Damage,Fire,1,?,2,3,?,53838.16068029139,Toyota,0
+539,51,1833.1221198034657,5000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,3,?,2,2,NO,31037.22763546385,BMW,1
+540,49,1933.47724734463,1000000,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,None,2,YES,1,0,YES,14588.770101613856,Audi,0
+541,71,1793.191425898176,2000000,MALE,College,Vehicle Theft,Front Collision,Major Damage,Fire,1,NO,0,3,NO,73706.8301614278,Toyota,0
+542,65,1714.274112087317,2000000,MALE,College,Multi-vehicle Collision,Front Collision,Major Damage,Police,2,YES,2,2,YES,60178.55989958042,Volkswagen,0
+543,42,1482.8629709585325,0,FEMALE,High School,Vehicle Theft,Front Collision,Total Loss,Fire,3,YES,0,1,NO,65579.80030370706,Audi,0
+544,57,1326.2860559137089,5000000,MALE,PhD,Parked Car,Front Collision,Major Damage,Other,3,NO,0,1,NO,966.0420755285909,Toyota,1
+545,62,630.4801398671152,0,FEMALE,PhD,Parked Car,None,Minor Damage,Other,1,YES,0,3,YES,92758.94986921168,Honda,1
+546,70,1112.679819606048,2000000,FEMALE,Masters,Vehicle Theft,Front Collision,Major Damage,Other,3,YES,0,1,YES,6722.389725910369,Ford,0
+547,18,1059.032775518471,1000000,MALE,College,Single Vehicle Collision,Side Collision,Total Loss,Other,4,?,2,3,NO,36743.907925486565,Toyota,0
+548,33,889.6306756404892,0,MALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Police,4,NO,2,0,NO,40330.89380020485,Honda,0
+549,56,1585.1301705328774,0,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Fire,1,?,0,0,NO,235.4168973450897,BMW,0
+550,22,1243.8136026181562,1000000,MALE,High School,Multi-vehicle Collision,None,Major Damage,Police,4,?,0,2,?,49759.22200414463,Honda,0
+551,39,621.569323861472,0,FEMALE,High School,Vehicle Theft,None,Major Damage,Police,2,NO,1,3,YES,75305.6185516499,BMW,0
+552,46,830.274802924717,1000000,MALE,High School,Parked Car,Front Collision,Trivial Damage,Police,1,NO,1,2,?,82344.53844616574,Toyota,0
+553,72,1524.888145489394,5000000,FEMALE,College,Multi-vehicle Collision,None,Trivial Damage,Other,1,YES,1,2,?,87951.75963125785,BMW,1
+554,20,614.1962892354503,1000000,FEMALE,High School,Parked Car,Rear Collision,Minor Damage,Other,2,?,2,0,YES,48823.11494470541,Honda,0
+555,29,1776.810371073153,5000000,FEMALE,High School,Multi-vehicle Collision,None,Trivial Damage,Other,4,NO,1,2,YES,63100.55543391208,Ford,1
+556,43,1242.7197905209614,1000000,FEMALE,College,Multi-vehicle Collision,None,Minor Damage,Fire,4,?,2,1,?,8044.019358320226,Audi,0
+557,33,1220.8798659899721,2000000,MALE,College,Vehicle Theft,None,Total Loss,None,4,?,2,2,YES,48855.018605746816,Audi,0
+558,68,1388.6116769892765,2000000,MALE,PhD,Single Vehicle Collision,None,Trivial Damage,Other,1,NO,2,3,NO,15566.093911686354,Ford,1
+559,54,1737.0214488877239,5000000,FEMALE,High School,Vehicle Theft,Side Collision,Major Damage,Fire,1,YES,2,1,NO,37027.34745048989,Volkswagen,0
+560,39,1021.7138118532896,5000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Trivial Damage,Other,4,?,1,0,?,32997.60075517347,Audi,0
+561,74,1517.0242288385953,2000000,MALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,Other,3,NO,0,3,?,42411.70366642666,Toyota,0
+562,46,1348.5979459936866,5000000,MALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Police,4,YES,0,1,YES,57206.498135615846,Volkswagen,0
+563,31,900.5424052541321,1000000,MALE,High School,Parked Car,Front Collision,Total Loss,Police,2,?,0,3,YES,90297.37704159328,Toyota,1
+564,45,1817.944979532737,1000000,MALE,PhD,Parked Car,Rear Collision,Major Damage,Police,1,NO,1,1,?,39509.01467161578,Honda,1
+565,22,1696.1390324103922,2000000,MALE,Masters,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,2,?,0,3,?,98115.00645158392,Honda,0
+566,64,1487.6777519876382,0,MALE,PhD,Parked Car,Front Collision,Major Damage,None,2,NO,1,3,NO,75926.90200031517,Volkswagen,0
+567,66,1775.8725936413628,1000000,FEMALE,Masters,Multi-vehicle Collision,None,Major Damage,None,1,NO,1,1,NO,51196.956574159485,Volkswagen,0
+568,47,1800.9413014397035,5000000,MALE,High School,Single Vehicle Collision,None,Minor Damage,Fire,3,?,1,0,YES,64438.24106748321,Volkswagen,0
+569,63,1562.5444650725522,0,MALE,Masters,Single Vehicle Collision,Side Collision,Major Damage,Other,4,?,0,0,NO,10312.194696081255,Volkswagen,0
+570,69,1755.519992545508,0,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,2,NO,0,3,YES,84467.70097823412,BMW,0
+571,22,1546.2071925039254,1000000,MALE,College,Single Vehicle Collision,Rear Collision,Trivial Damage,Other,1,YES,0,3,YES,58277.50976089019,Volkswagen,0
+572,29,1520.2111576404507,1000000,MALE,Masters,Vehicle Theft,None,Major Damage,Fire,2,?,2,0,YES,98608.14127293922,Volkswagen,0
+573,33,1427.9170673227763,0,MALE,Masters,Vehicle Theft,Rear Collision,Major Damage,Fire,4,NO,1,0,NO,63679.23150090962,Honda,0
+574,43,1629.074959336462,0,MALE,High School,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,NO,2,2,?,83427.74716830587,Toyota,0
+575,43,737.9076579396105,2000000,MALE,PhD,Multi-vehicle Collision,None,Major Damage,None,3,YES,1,0,?,79996.29800524445,Honda,0
+576,65,1821.3061387983926,5000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Minor Damage,Police,3,YES,0,3,NO,34611.569031680054,Audi,1
+577,38,1807.7652916178479,2000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,Fire,1,YES,1,1,?,26035.101460797843,BMW,1
+578,56,543.8709245518387,1000000,FEMALE,Masters,Parked Car,Rear Collision,Trivial Damage,None,1,?,1,0,YES,43106.30898480785,BMW,0
+579,53,1738.725125847144,2000000,FEMALE,Masters,Vehicle Theft,None,Major Damage,Police,3,NO,2,2,?,46777.41030644283,Toyota,0
+580,50,693.3048012101679,2000000,MALE,College,Parked Car,None,Major Damage,Police,4,NO,1,2,NO,24084.461723470726,Volkswagen,1
+581,47,1002.6782813887128,2000000,FEMALE,PhD,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,4,NO,0,2,?,89470.32754776209,Honda,1
+582,54,1615.2623844374116,2000000,MALE,High School,Multi-vehicle Collision,None,Total Loss,Other,1,YES,1,1,YES,54300.53144383454,Audi,1
+583,40,741.1398440724623,5000000,FEMALE,High School,Parked Car,None,Major Damage,Other,3,NO,1,0,YES,97846.5947761416,Honda,0
+584,27,1726.9505361785932,5000000,FEMALE,College,Single Vehicle Collision,None,Minor Damage,Other,4,?,1,0,NO,81020.77602682171,Volkswagen,1
+585,71,1748.201266936613,0,MALE,PhD,Parked Car,Rear Collision,Trivial Damage,Fire,4,YES,2,0,NO,55614.915553155406,Volkswagen,0
+586,22,1261.2016006412543,1000000,MALE,Masters,Parked Car,None,Trivial Damage,Other,4,YES,1,1,NO,94709.32378662149,Ford,0
+587,53,509.5788075752504,2000000,MALE,College,Vehicle Theft,Side Collision,Major Damage,None,1,YES,1,1,YES,50536.994028021174,Honda,1
+588,51,930.5571997623692,0,MALE,PhD,Vehicle Theft,Rear Collision,Major Damage,None,3,YES,2,3,?,88721.94060061518,Toyota,0
+589,69,1425.3903775636134,0,MALE,Masters,Parked Car,None,Total Loss,None,2,?,2,2,?,35878.66364146097,Honda,1
+590,48,1971.7792670411352,0,FEMALE,College,Parked Car,None,Total Loss,None,3,NO,2,2,NO,37926.374102069,BMW,0
+591,27,1447.7202905250026,5000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,Police,3,?,2,0,?,41871.25522879602,Audi,1
+592,36,889.7053715962397,2000000,FEMALE,High School,Vehicle Theft,Rear Collision,Minor Damage,None,1,NO,0,1,?,54707.90202973029,Toyota,0
+593,49,1451.008554649417,2000000,FEMALE,High School,Vehicle Theft,Front Collision,Total Loss,Other,4,?,0,1,NO,55393.67799286252,Ford,1
+594,18,1309.9780695737832,1000000,FEMALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Fire,4,YES,1,0,NO,49690.25227554071,Audi,0
+595,73,1669.7680927267154,2000000,FEMALE,High School,Single Vehicle Collision,Rear Collision,Total Loss,Other,1,YES,0,0,YES,30669.49726095843,Audi,0
+596,22,660.4709582404377,2000000,FEMALE,PhD,Vehicle Theft,None,Major Damage,None,1,?,1,3,YES,92727.92583260401,BMW,0
+597,62,1641.541853753042,0,MALE,Masters,Vehicle Theft,None,Trivial Damage,Police,1,?,0,2,YES,58899.7511251905,BMW,0
+598,21,1311.8998680141653,1000000,MALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,None,1,NO,2,2,YES,40833.147697540335,BMW,0
+599,33,1944.488005788492,2000000,FEMALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Fire,1,?,2,2,?,65152.57837828746,Toyota,0
+600,41,1012.8082490580291,5000000,FEMALE,College,Vehicle Theft,Front Collision,Total Loss,Other,2,?,0,3,?,76819.87910519954,Honda,0
+601,33,1448.9328397009222,2000000,MALE,PhD,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,NO,0,0,YES,96076.73601400148,Audi,0
+602,72,1898.0421582650263,0,MALE,College,Single Vehicle Collision,Front Collision,Total Loss,Fire,3,NO,1,0,YES,50004.9613105315,Honda,0
+603,19,653.7645919860189,5000000,MALE,High School,Parked Car,Side Collision,Trivial Damage,Fire,3,NO,1,2,NO,11298.641184040804,Honda,1
+604,66,1905.8427308546768,0,MALE,Masters,Multi-vehicle Collision,Rear Collision,Major Damage,Other,4,?,1,2,?,44132.50356351048,BMW,0
+605,45,1531.82858345122,2000000,FEMALE,PhD,Multi-vehicle Collision,None,Total Loss,None,2,NO,2,3,?,47949.15908920179,Honda,0
+606,49,601.7555886577578,5000000,MALE,College,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,3,YES,2,1,YES,89709.70841074882,Audi,0
+607,44,951.4453504202244,1000000,FEMALE,Masters,Single Vehicle Collision,None,Total Loss,Other,4,YES,2,1,?,39540.59676944901,Audi,0
+608,37,1562.2581329679224,1000000,FEMALE,Masters,Vehicle Theft,None,Minor Damage,Police,2,YES,2,2,NO,95337.09406222512,Volkswagen,0
+609,41,601.0259022031576,5000000,FEMALE,High School,Parked Car,Front Collision,Trivial Damage,Other,2,?,1,3,NO,48564.67758066204,Ford,0
+610,29,1373.25569026441,5000000,MALE,High School,Parked Car,Front Collision,Trivial Damage,Police,4,YES,2,2,?,97380.672047795,Toyota,1
+611,67,1018.824585429435,0,MALE,Masters,Single Vehicle Collision,Rear Collision,Trivial Damage,Other,2,?,2,1,YES,919.0122809831232,Honda,0
+612,52,1431.3732766512157,5000000,FEMALE,Masters,Vehicle Theft,Side Collision,Major Damage,None,4,?,2,2,?,89891.65594315404,Toyota,0
+613,50,568.6130507187693,0,FEMALE,PhD,Vehicle Theft,Side Collision,Major Damage,Fire,3,YES,2,1,NO,93118.93314914074,Toyota,0
+614,50,1807.3052092285643,2000000,FEMALE,Masters,Multi-vehicle Collision,None,Major Damage,None,4,NO,0,1,YES,96105.99148294481,Toyota,0
+615,68,1960.2334537660954,0,MALE,PhD,Multi-vehicle Collision,Front Collision,Minor Damage,Other,2,?,1,1,?,1406.3457640440236,Volkswagen,0
+616,60,1953.3167829285371,5000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Minor Damage,Fire,3,YES,1,0,YES,17252.91357137587,Toyota,1
+617,54,1624.477747614387,5000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,3,?,2,0,YES,65411.073859014294,Volkswagen,0
+618,29,695.1293601959479,2000000,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Minor Damage,Other,1,NO,0,2,NO,2644.7219043372024,Audi,0
+619,20,1637.394793893534,5000000,FEMALE,College,Vehicle Theft,Rear Collision,Total Loss,Fire,1,NO,1,1,YES,6454.538718032423,Honda,0
+620,18,536.8803746882022,5000000,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,2,YES,1,0,?,22185.77948197485,Volkswagen,1
+621,50,533.1853272934959,1000000,MALE,PhD,Parked Car,Side Collision,Trivial Damage,Police,4,?,2,2,YES,51292.73289751403,Ford,0
+622,57,985.4153287243118,1000000,MALE,PhD,Vehicle Theft,Side Collision,Total Loss,None,4,?,2,2,YES,54635.665670754075,Toyota,0
+623,27,1232.9647856069987,2000000,FEMALE,College,Vehicle Theft,Side Collision,Trivial Damage,Other,2,?,1,2,?,3522.6861670710846,Ford,0
+624,60,1655.6111267116898,0,MALE,PhD,Parked Car,Front Collision,Minor Damage,Police,3,?,1,2,NO,17119.688353074962,Audi,0
+625,61,1524.9430649097578,1000000,FEMALE,Masters,Single Vehicle Collision,None,Major Damage,Fire,2,YES,0,2,NO,50020.59676613207,Audi,1
+626,46,1168.8540595651225,0,MALE,College,Parked Car,Rear Collision,Total Loss,Police,2,NO,1,3,?,59434.66803224618,BMW,0
+627,30,910.4399994224989,5000000,MALE,High School,Vehicle Theft,Front Collision,Minor Damage,Police,3,YES,1,1,?,14925.329478972915,Toyota,0
+628,29,1995.6867502365667,1000000,MALE,High School,Single Vehicle Collision,Rear Collision,Total Loss,None,4,?,2,2,NO,39944.25705350237,BMW,1
+629,48,1139.2719533539594,2000000,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Total Loss,None,2,?,1,3,YES,90449.70350804355,Ford,0
+630,63,1177.0805364945131,2000000,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,4,NO,2,1,?,99890.03877591259,Honda,0
+631,19,745.4357317875038,2000000,MALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,None,2,?,1,0,YES,98722.72403763101,BMW,0
+632,68,1692.214323124894,1000000,FEMALE,PhD,Vehicle Theft,Rear Collision,Minor Damage,Police,3,YES,1,2,?,88179.28357765856,Audi,0
+633,67,1540.523338672233,0,FEMALE,Masters,Parked Car,Rear Collision,Total Loss,Police,3,YES,1,3,NO,39526.542786199585,Toyota,0
+634,52,831.1544191831406,5000000,FEMALE,High School,Single Vehicle Collision,None,Trivial Damage,None,1,NO,0,0,YES,68688.77177827094,Ford,1
+635,40,623.571568423764,0,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,3,YES,2,3,YES,41717.56355564145,Volkswagen,0
+636,34,1520.7489531120696,0,MALE,Masters,Single Vehicle Collision,Side Collision,Total Loss,Police,1,YES,0,1,?,64887.84997973786,Audi,0
+637,43,1481.7668214217028,5000000,MALE,College,Vehicle Theft,Rear Collision,Minor Damage,Fire,2,YES,1,1,YES,31012.303849851374,Volkswagen,1
+638,25,909.889290497314,5000000,MALE,High School,Multi-vehicle Collision,None,Minor Damage,None,4,YES,0,0,?,60659.605135672165,Honda,0
+639,46,1926.2953433756156,1000000,MALE,College,Vehicle Theft,None,Total Loss,Police,3,?,2,3,NO,52423.47380562971,Toyota,0
+640,43,726.5868376713504,1000000,MALE,High School,Parked Car,Side Collision,Minor Damage,None,3,YES,1,2,YES,2545.5785547386754,Honda,0
+641,27,1148.5022015639029,1000000,FEMALE,High School,Vehicle Theft,Front Collision,Trivial Damage,Fire,3,NO,0,2,?,79091.22008423676,Honda,1
+642,43,1915.4238802513983,1000000,MALE,High School,Vehicle Theft,Rear Collision,Total Loss,None,2,NO,0,0,YES,1288.593441291046,Toyota,1
+643,51,1129.5909753891833,1000000,MALE,High School,Parked Car,None,Trivial Damage,Police,1,YES,2,0,?,29386.278631104848,Toyota,1
+644,68,1457.7889214961283,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Major Damage,None,2,NO,0,0,?,691.8141388548368,Volkswagen,1
+645,58,1096.3915969441914,0,FEMALE,College,Parked Car,Rear Collision,Major Damage,Police,4,YES,2,3,?,37682.5211881903,Honda,0
+646,24,911.3228035230051,1000000,FEMALE,College,Parked Car,Front Collision,Minor Damage,Police,2,NO,1,2,NO,6409.736763597517,Ford,0
+647,21,1975.9664719397424,1000000,MALE,High School,Vehicle Theft,None,Major Damage,Police,4,NO,1,2,YES,91359.745586441,Volkswagen,1
+648,70,1114.0010094725644,0,FEMALE,High School,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,3,YES,0,2,NO,41626.361586770574,Toyota,0
+649,67,1841.1488055187017,1000000,FEMALE,College,Multi-vehicle Collision,None,Major Damage,None,4,YES,1,0,?,46003.627908954564,Audi,0
+650,62,844.9319088366292,0,FEMALE,PhD,Parked Car,Side Collision,Trivial Damage,Fire,4,?,1,2,?,35050.0385854764,Volkswagen,0
+651,28,819.6570560376249,0,FEMALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,None,1,YES,0,1,NO,62787.86480475645,BMW,0
+652,46,546.7011243267671,5000000,FEMALE,Masters,Parked Car,Rear Collision,Minor Damage,Fire,4,YES,1,0,NO,78462.37085015855,Ford,1
+653,73,1477.5002380638275,2000000,FEMALE,College,Parked Car,None,Trivial Damage,Other,4,?,0,2,YES,64849.859630592895,Volkswagen,0
+654,53,1052.7895155856418,5000000,FEMALE,High School,Parked Car,Rear Collision,Major Damage,Police,2,YES,2,3,?,74845.89112767324,Toyota,0
+655,42,1796.5373747594556,2000000,MALE,High School,Parked Car,None,Minor Damage,Police,3,YES,2,0,NO,90606.76898457512,Toyota,1
+656,38,1209.8148600373356,2000000,MALE,PhD,Vehicle Theft,None,Total Loss,Fire,2,?,2,1,?,86368.29851397572,Ford,0
+657,74,1952.2901418720826,2000000,FEMALE,Masters,Single Vehicle Collision,Front Collision,Minor Damage,Other,2,YES,0,1,?,67438.43943009421,BMW,0
+658,53,778.2882735546817,1000000,MALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,Police,3,YES,0,3,YES,21542.33249415242,Volkswagen,0
+659,27,1802.9347519334162,5000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,None,3,?,1,3,YES,63806.51481908869,Volkswagen,1
+660,54,1664.8952791876127,2000000,FEMALE,College,Parked Car,Rear Collision,Major Damage,Fire,4,?,1,0,YES,50657.70126447704,Honda,1
+661,26,1656.382766966078,0,MALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Police,4,NO,1,0,NO,71750.20117794097,Audi,1
+662,41,1767.1748421753316,1000000,FEMALE,PhD,Parked Car,Front Collision,Total Loss,Police,1,YES,1,1,?,83309.8716744522,Toyota,0
+663,52,1641.5359864144984,5000000,FEMALE,PhD,Parked Car,Side Collision,Major Damage,Fire,2,NO,1,3,NO,74297.8775689231,Volkswagen,0
+664,66,1439.3304824471231,2000000,FEMALE,PhD,Single Vehicle Collision,None,Total Loss,Fire,3,NO,0,0,NO,84671.4608791324,Volkswagen,1
+665,52,696.8673165235814,0,MALE,College,Parked Car,None,Major Damage,None,4,?,0,1,YES,6480.250696768283,Volkswagen,1
+666,65,548.7892692368779,5000000,MALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,None,3,YES,2,3,?,3258.841819922649,BMW,0
+667,53,1881.2717717235303,5000000,MALE,Masters,Parked Car,None,Major Damage,Police,4,YES,2,1,?,25924.206713189436,Audi,0
+668,35,1424.975471781107,1000000,MALE,PhD,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,1,?,2,2,YES,90076.54180245197,Volkswagen,1
+669,66,1694.8059364642645,5000000,FEMALE,Masters,Parked Car,Side Collision,Total Loss,Fire,1,NO,2,3,?,82383.55917329899,Ford,1
+670,56,1222.283527268825,1000000,FEMALE,High School,Vehicle Theft,Front Collision,Total Loss,Police,3,?,0,0,YES,68304.45704975163,Toyota,1
+671,49,675.9622834435918,2000000,MALE,High School,Vehicle Theft,Side Collision,Total Loss,Police,1,YES,0,0,NO,70105.79087722763,Honda,1
+672,41,687.7786883038257,1000000,FEMALE,High School,Single Vehicle Collision,None,Total Loss,Fire,3,?,0,2,NO,72694.37987889543,Ford,0
+673,40,1528.347930843457,0,FEMALE,Masters,Parked Car,Rear Collision,Trivial Damage,Police,4,YES,1,3,YES,94266.00977842622,Toyota,0
+674,49,1145.4588423491941,1000000,MALE,College,Multi-vehicle Collision,None,Total Loss,Police,2,NO,1,1,NO,83235.896115525,BMW,0
+675,54,800.7870900505051,0,FEMALE,College,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,1,YES,2,0,NO,62376.699664002044,Audi,0
+676,29,1237.3918201121553,1000000,MALE,College,Parked Car,Front Collision,Trivial Damage,None,4,NO,1,2,YES,66604.97198218833,Audi,0
+677,66,596.3134056127011,5000000,FEMALE,College,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,2,NO,0,2,NO,21452.652179906083,Toyota,0
+678,72,1372.9571028715982,2000000,MALE,High School,Vehicle Theft,Side Collision,Total Loss,Other,2,YES,2,3,?,65766.15063311163,Ford,0
+679,30,903.4901066526465,0,FEMALE,High School,Multi-vehicle Collision,None,Major Damage,None,2,YES,2,3,NO,42525.433340604,Honda,0
+680,40,1696.3386509557822,1000000,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Minor Damage,None,4,NO,1,0,YES,15380.8908735138,BMW,0
+681,42,965.5429383853607,1000000,MALE,Masters,Vehicle Theft,None,Total Loss,None,4,?,2,2,?,80659.64164273278,Toyota,0
+682,52,1182.8302236227019,1000000,MALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Other,3,YES,1,1,?,51073.68527033425,BMW,0
+683,58,517.4308098621509,5000000,MALE,College,Vehicle Theft,Front Collision,Total Loss,Other,2,NO,1,2,NO,97744.76166477322,Audi,0
+684,47,608.6703316918383,5000000,MALE,High School,Parked Car,Side Collision,Total Loss,None,2,NO,2,1,?,28239.767512005044,Volkswagen,0
+685,34,1088.7403346100273,0,FEMALE,College,Parked Car,Front Collision,Total Loss,Police,2,?,1,1,YES,48118.94421927717,Volkswagen,1
+686,66,1219.9082520756851,0,FEMALE,PhD,Vehicle Theft,Rear Collision,Major Damage,Police,3,YES,1,0,?,44854.745921419926,Honda,0
+687,37,1400.0308221789555,5000000,MALE,Masters,Parked Car,Front Collision,Minor Damage,Other,2,NO,1,2,NO,12165.874291014614,BMW,0
+688,65,937.4938680639548,0,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Trivial Damage,Other,4,?,1,1,NO,42668.91635519487,Toyota,0
+689,42,1542.4728291898139,2000000,MALE,College,Parked Car,None,Trivial Damage,Other,2,NO,2,3,?,28826.590296450395,Honda,0
+690,39,1790.1835957838068,2000000,MALE,PhD,Parked Car,None,Trivial Damage,None,1,YES,0,1,YES,16116.015089556746,Ford,0
+691,30,1669.7764833400247,5000000,FEMALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Police,4,?,0,3,YES,28287.342845210314,Volkswagen,1
+692,36,559.4282380225358,0,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,Other,3,NO,1,3,NO,23401.84395751256,Toyota,1
+693,66,1220.7604208867433,1000000,MALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,Other,2,?,1,2,NO,73433.94574748722,BMW,0
+694,53,657.3952676272623,2000000,MALE,College,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,1,YES,1,3,YES,3174.440308090094,Honda,0
+695,29,863.0675237937912,5000000,MALE,High School,Multi-vehicle Collision,Side Collision,Major Damage,None,3,?,0,1,?,61784.52851653081,Toyota,1
+696,58,1979.9938899007198,0,FEMALE,College,Parked Car,Front Collision,Minor Damage,Fire,3,YES,1,3,?,76090.06806815829,Honda,1
+697,36,713.7433143522699,5000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Police,4,NO,2,2,?,48124.273301250425,Honda,0
+698,29,1248.332230177034,1000000,FEMALE,PhD,Vehicle Theft,Side Collision,Minor Damage,Fire,3,YES,2,0,?,93163.34150279105,Honda,0
+699,26,1427.2336014771786,2000000,FEMALE,High School,Single Vehicle Collision,Front Collision,Major Damage,Fire,3,NO,2,1,YES,70817.28145412987,BMW,0
+700,24,1553.697455816156,5000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,3,NO,0,1,NO,74817.57276601058,Toyota,0
+701,45,1339.4730252303711,5000000,MALE,Masters,Parked Car,Front Collision,Minor Damage,None,3,YES,1,2,NO,19773.65539534294,Audi,0
+702,31,514.6562711287755,5000000,MALE,Masters,Parked Car,Side Collision,Major Damage,Police,2,NO,1,2,?,77751.82802632345,Audi,0
+703,48,989.6919623659878,1000000,MALE,Masters,Parked Car,Front Collision,Major Damage,Fire,2,?,1,2,YES,83226.26413470317,BMW,0
+704,69,1276.567465077067,5000000,MALE,College,Multi-vehicle Collision,Side Collision,Total Loss,None,2,NO,0,2,YES,36190.512201758356,BMW,0
+705,36,631.79974871725,1000000,MALE,College,Multi-vehicle Collision,Front Collision,Major Damage,Police,2,YES,0,1,?,21414.970496493825,Volkswagen,1
+706,64,1025.9403968137713,1000000,FEMALE,PhD,Single Vehicle Collision,None,Trivial Damage,Other,1,?,0,0,?,38566.562852441304,Honda,1
+707,33,549.8046631870499,1000000,FEMALE,Masters,Parked Car,None,Minor Damage,Fire,2,?,0,3,?,73986.8361031137,Toyota,0
+708,70,617.8677457325311,2000000,MALE,College,Single Vehicle Collision,Front Collision,Major Damage,Police,3,NO,2,3,NO,41822.136686283404,Toyota,1
+709,22,1095.384914302394,2000000,MALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Fire,2,NO,0,0,?,73691.52233495632,Ford,0
+710,52,699.0736310645905,5000000,FEMALE,College,Vehicle Theft,Side Collision,Major Damage,Other,2,YES,0,0,NO,11445.097643656012,Ford,1
+711,29,1351.3112723923373,5000000,FEMALE,High School,Parked Car,None,Major Damage,Police,4,?,0,0,YES,80620.56987779959,Audi,0
+712,42,1534.1974537058986,2000000,FEMALE,High School,Parked Car,Rear Collision,Major Damage,None,3,YES,1,2,YES,25395.427416071503,Ford,0
+713,69,1700.8800486636244,0,FEMALE,Masters,Vehicle Theft,Side Collision,Major Damage,Police,2,NO,1,1,NO,24968.00587268791,Ford,0
+714,38,800.2253663672152,2000000,MALE,PhD,Parked Car,None,Major Damage,None,2,?,1,1,NO,59079.05842386569,Audi,0
+715,53,751.2238733886046,1000000,MALE,College,Multi-vehicle Collision,None,Trivial Damage,Police,2,YES,2,1,NO,7104.792770124266,Volkswagen,1
+716,70,656.8517605016004,2000000,MALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,None,1,YES,2,2,NO,2727.14289579839,Audi,0
+717,40,1454.645374315455,1000000,MALE,High School,Parked Car,Side Collision,Minor Damage,Other,2,YES,0,1,?,26176.76366281558,Ford,0
+718,33,1559.7135897303517,5000000,MALE,High School,Vehicle Theft,Rear Collision,Minor Damage,Other,4,YES,1,2,YES,53852.94831840879,Toyota,0
+719,74,547.3792172384631,0,FEMALE,PhD,Single Vehicle Collision,Rear Collision,Minor Damage,Other,3,YES,2,1,?,90770.8769839002,Ford,0
+720,56,1904.3183693655346,5000000,MALE,PhD,Parked Car,Rear Collision,Trivial Damage,Police,3,?,1,0,NO,84658.87411309996,Honda,0
+721,62,577.9569254772086,1000000,FEMALE,PhD,Parked Car,Side Collision,Total Loss,Other,2,YES,2,3,?,49095.601346105446,Honda,0
+722,70,1311.9445029516057,1000000,MALE,Masters,Single Vehicle Collision,Rear Collision,Total Loss,Fire,2,?,2,3,?,3801.4941699799274,Honda,1
+723,59,1563.5907791763746,1000000,MALE,High School,Parked Car,Rear Collision,Trivial Damage,Other,2,YES,0,2,YES,53571.74818946798,Volkswagen,1
+724,56,1806.4536856191285,0,MALE,Masters,Single Vehicle Collision,Rear Collision,Trivial Damage,None,3,NO,0,1,?,70509.08043253703,BMW,1
+725,31,1571.1303981986416,2000000,MALE,High School,Vehicle Theft,Front Collision,Major Damage,None,3,NO,2,3,YES,33982.53679925087,Honda,0
+726,48,1702.5921246046878,5000000,MALE,High School,Multi-vehicle Collision,Front Collision,Major Damage,None,1,YES,0,0,NO,11195.223997837305,Toyota,0
+727,22,1009.1752888142091,5000000,FEMALE,College,Vehicle Theft,Side Collision,Major Damage,Police,4,NO,2,0,?,27928.938525245376,Volkswagen,0
+728,52,1722.2376706197683,2000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,1,?,2,0,NO,77181.7275603346,BMW,0
+729,40,620.1722695770127,5000000,FEMALE,High School,Single Vehicle Collision,Rear Collision,Major Damage,Other,4,YES,1,2,YES,35189.2588451045,BMW,0
+730,46,1842.2249840907914,0,MALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Fire,1,?,0,2,NO,81216.95091950244,Honda,1
+731,60,1321.3885642306045,5000000,MALE,High School,Vehicle Theft,None,Minor Damage,Fire,3,YES,0,1,NO,32020.193035566834,Ford,0
+732,28,1725.9466549437407,1000000,FEMALE,Masters,Multi-vehicle Collision,None,Major Damage,None,1,NO,0,0,YES,16439.14833754043,Audi,1
+733,35,1178.47742677745,2000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Minor Damage,None,4,?,1,1,NO,43641.25111540946,Ford,1
+734,64,1465.3665427947876,0,MALE,High School,Multi-vehicle Collision,Rear Collision,Total Loss,None,2,NO,1,1,NO,45282.22377768498,Ford,1
+735,29,1289.6039914041698,2000000,FEMALE,High School,Parked Car,Front Collision,Major Damage,Police,4,NO,1,0,NO,1709.2110330787634,BMW,1
+736,26,1597.3842826329978,0,MALE,Masters,Vehicle Theft,Front Collision,Total Loss,Fire,2,YES,0,1,?,11792.80276336198,BMW,0
+737,27,622.4449730458844,1000000,FEMALE,PhD,Parked Car,Front Collision,Total Loss,Fire,3,?,0,3,NO,18574.109275404462,Volkswagen,0
+738,61,590.5281259858457,2000000,MALE,College,Single Vehicle Collision,Side Collision,Total Loss,Police,4,NO,0,2,YES,11447.373006129621,Volkswagen,0
+739,34,870.6548510152197,5000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,Police,1,YES,1,1,?,34218.45493459424,BMW,0
+740,55,739.3170201697825,0,MALE,Masters,Parked Car,Rear Collision,Trivial Damage,Police,4,YES,1,0,?,96465.8232761401,Toyota,0
+741,24,1807.6753498883024,2000000,MALE,PhD,Parked Car,Side Collision,Major Damage,Fire,2,YES,2,2,YES,50971.33157887509,Toyota,0
+742,63,828.8209810370665,5000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Fire,3,NO,1,2,NO,62792.84678467758,Audi,0
+743,30,1963.797883728697,2000000,MALE,Masters,Multi-vehicle Collision,Front Collision,Major Damage,None,1,YES,2,1,?,35703.009204450515,BMW,1
+744,57,1005.3436876566602,2000000,MALE,College,Vehicle Theft,Side Collision,Total Loss,None,4,?,0,3,?,32416.427388150292,Honda,1
+745,59,773.1768735330489,2000000,FEMALE,High School,Parked Car,None,Trivial Damage,Fire,2,?,1,1,?,2412.362514309335,Volkswagen,0
+746,26,1684.5477607137186,0,MALE,Masters,Parked Car,Rear Collision,Minor Damage,None,1,NO,0,3,NO,50083.33220203464,BMW,0
+747,67,1488.0616632513143,5000000,FEMALE,Masters,Single Vehicle Collision,None,Trivial Damage,Police,3,?,0,2,?,48412.539774491466,Toyota,0
+748,44,1247.2935746797084,1000000,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Other,1,YES,0,1,YES,15867.289545494192,BMW,0
+749,19,1333.0453264064467,0,MALE,Masters,Single Vehicle Collision,None,Minor Damage,None,3,NO,0,0,NO,76455.9676206497,Toyota,1
+750,22,1578.8026674083958,0,MALE,High School,Parked Car,Side Collision,Major Damage,Fire,1,YES,1,1,YES,49318.165598069194,BMW,0
+751,46,842.6821119969482,0,MALE,College,Single Vehicle Collision,Rear Collision,Minor Damage,None,4,NO,0,3,YES,33965.49761914117,Honda,0
+752,54,1994.5008740851129,1000000,FEMALE,High School,Parked Car,Rear Collision,Major Damage,None,2,NO,2,3,?,14776.200011390405,Audi,1
+753,55,1962.1897432201747,5000000,MALE,High School,Parked Car,Rear Collision,Major Damage,None,4,YES,1,1,?,55260.86661440414,Honda,1
+754,36,1475.4885295204053,5000000,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,Other,4,?,0,3,?,75306.42090627209,Toyota,0
+755,25,799.3136763937177,5000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,Police,3,?,1,2,YES,28271.73533322867,Volkswagen,0
+756,65,1520.342363646937,2000000,MALE,High School,Multi-vehicle Collision,None,Minor Damage,Fire,3,NO,2,1,NO,21957.555722514582,Volkswagen,0
+757,62,608.2976134687638,2000000,MALE,High School,Multi-vehicle Collision,Side Collision,Trivial Damage,Other,3,YES,0,3,?,52241.302910051236,Ford,0
+758,18,545.9787533087091,2000000,MALE,High School,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,4,YES,2,1,?,15618.795920750692,Honda,0
+759,39,886.5243327668205,1000000,FEMALE,High School,Parked Car,Rear Collision,Major Damage,Fire,1,NO,0,1,YES,66694.67732076907,BMW,0
+760,69,1193.9344351089744,2000000,FEMALE,College,Single Vehicle Collision,Front Collision,Total Loss,Fire,1,?,2,0,NO,60573.82843162862,Audi,0
+761,34,1802.4087581125707,1000000,FEMALE,College,Vehicle Theft,Side Collision,Minor Damage,Other,4,YES,0,1,YES,8799.49675418372,BMW,0
+762,24,1590.753604649462,5000000,FEMALE,PhD,Parked Car,Front Collision,Minor Damage,Police,4,?,1,0,?,3748.3859001992496,BMW,0
+763,42,1614.0597817999715,2000000,MALE,PhD,Vehicle Theft,Rear Collision,Total Loss,Fire,2,?,0,3,YES,62066.83639359963,Honda,1
+764,62,1138.240001672113,2000000,FEMALE,High School,Single Vehicle Collision,None,Total Loss,Police,3,NO,1,0,?,29499.948021475204,Audi,0
+765,21,1018.9024888204443,0,FEMALE,Masters,Parked Car,Rear Collision,Total Loss,Police,3,NO,0,0,NO,8735.930742022514,Ford,0
+766,53,1056.558144476904,1000000,MALE,High School,Vehicle Theft,Side Collision,Major Damage,None,4,?,0,0,YES,75966.927625153,BMW,1
+767,23,1981.4743456040867,5000000,MALE,Masters,Vehicle Theft,None,Total Loss,Other,4,YES,2,2,?,31472.995901462647,Audi,0
+768,48,560.1637871187237,0,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,1,YES,2,0,?,46013.99500885854,Ford,1
+769,36,1800.5472441836728,0,MALE,PhD,Multi-vehicle Collision,Front Collision,Minor Damage,None,4,NO,2,1,?,23757.611452631547,BMW,0
+770,61,1368.0131128585901,5000000,FEMALE,PhD,Multi-vehicle Collision,Front Collision,Total Loss,None,1,?,0,0,?,62768.97612796066,Audi,0
+771,71,1157.9231287843857,0,FEMALE,Masters,Parked Car,None,Total Loss,Police,4,YES,0,1,YES,30218.69269390051,Honda,0
+772,56,1587.8864906227047,1000000,MALE,High School,Single Vehicle Collision,Rear Collision,Major Damage,Fire,2,YES,0,0,?,96805.29402664007,Volkswagen,0
+773,44,1230.0034121370543,1000000,MALE,Masters,Single Vehicle Collision,None,Major Damage,Other,2,NO,1,2,YES,70324.46010682896,Volkswagen,0
+774,27,1810.1348571224908,2000000,MALE,PhD,Multi-vehicle Collision,None,Minor Damage,Fire,1,?,1,3,?,13758.555409709232,BMW,0
+775,43,1851.0527960168877,0,FEMALE,High School,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,3,YES,0,0,YES,41727.81448337933,BMW,0
+776,36,1132.581390310183,2000000,FEMALE,High School,Multi-vehicle Collision,None,Minor Damage,None,2,NO,2,0,YES,38603.56786301487,Audi,0
+777,56,915.2416958525773,0,MALE,Masters,Vehicle Theft,Front Collision,Total Loss,Fire,1,YES,2,2,?,53471.286360966275,Volkswagen,0
+778,20,1388.5254928900433,1000000,MALE,College,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,4,YES,2,0,?,84208.8743804774,BMW,0
+779,62,1868.5450184250365,1000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,None,4,YES,0,1,?,58383.859316781876,Ford,0
+780,30,815.9932835084999,1000000,MALE,PhD,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,1,NO,2,0,?,6249.512092239927,BMW,0
+781,67,1434.4498753452242,0,MALE,PhD,Parked Car,Front Collision,Trivial Damage,None,3,?,0,0,NO,65576.02811060523,Volkswagen,0
+782,45,1447.3403301387807,1000000,FEMALE,PhD,Parked Car,Front Collision,Minor Damage,Police,1,NO,1,3,?,925.7032647912538,Toyota,0
+783,37,1599.6695336229216,0,MALE,PhD,Parked Car,Front Collision,Major Damage,Police,1,?,2,3,?,78018.05000798526,Volkswagen,0
+784,45,697.3515276908897,2000000,FEMALE,PhD,Parked Car,Front Collision,Major Damage,Fire,2,YES,1,0,?,66696.94363388307,Ford,0
+785,25,1573.7374470231327,0,MALE,College,Vehicle Theft,Front Collision,Total Loss,None,1,?,2,2,YES,30947.68726942334,Audi,1
+786,58,1863.5487809984616,2000000,MALE,High School,Vehicle Theft,None,Major Damage,Fire,1,YES,0,3,?,29314.936278492623,Ford,0
+787,56,769.524663305363,0,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Major Damage,Fire,4,YES,0,0,YES,79847.47235497592,Toyota,0
+788,18,856.3149873858165,2000000,FEMALE,Masters,Vehicle Theft,Front Collision,Major Damage,None,2,NO,0,3,YES,78355.33552326959,Toyota,0
+789,20,1957.0926410624593,1000000,MALE,PhD,Multi-vehicle Collision,Front Collision,Major Damage,Fire,4,YES,0,0,YES,35295.00520223832,BMW,0
+790,30,771.4654290642346,2000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Total Loss,Police,4,NO,2,3,YES,29964.878035170055,BMW,0
+791,45,1781.5776400543687,1000000,MALE,PhD,Parked Car,Rear Collision,Minor Damage,None,3,?,1,3,NO,56026.49640939072,Volkswagen,0
+792,74,1238.416784672052,1000000,MALE,College,Vehicle Theft,Front Collision,Trivial Damage,None,3,?,0,1,?,935.7294324160036,Honda,0
+793,66,870.8466116047655,2000000,FEMALE,College,Vehicle Theft,None,Major Damage,None,2,YES,2,0,YES,8358.437094855575,Ford,0
+794,42,1806.1248519087671,0,MALE,High School,Multi-vehicle Collision,None,Minor Damage,None,2,NO,1,0,?,12704.3420558588,Volkswagen,0
+795,73,1167.9578825039982,0,MALE,College,Multi-vehicle Collision,None,Major Damage,Fire,3,YES,0,0,YES,18622.6406009347,Honda,0
+796,50,1272.2260308945351,5000000,FEMALE,College,Single Vehicle Collision,Side Collision,Major Damage,Fire,3,NO,1,0,NO,51250.61085487936,Volkswagen,0
+797,55,1038.8500540996486,0,FEMALE,High School,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,3,NO,0,3,YES,99224.96729462608,Toyota,0
+798,70,1389.426277152391,5000000,MALE,Masters,Multi-vehicle Collision,Front Collision,Trivial Damage,Other,3,NO,1,1,?,65296.07883456061,BMW,0
+799,23,745.2858088775341,0,FEMALE,PhD,Single Vehicle Collision,Side Collision,Trivial Damage,Other,3,?,1,1,?,6223.749565477437,BMW,0
+800,61,1086.622304977641,0,FEMALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,Police,4,NO,0,2,NO,52605.37946881795,Volkswagen,0
+801,62,1954.1184835029312,1000000,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Major Damage,Other,2,?,2,0,?,49714.85671771149,BMW,0
+802,49,887.2001490516914,5000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Major Damage,Police,4,NO,1,2,?,14502.364800223144,Audi,0
+803,62,1485.1049968119382,0,MALE,Masters,Vehicle Theft,None,Trivial Damage,Fire,4,?,0,3,YES,92035.20964336053,Volkswagen,1
+804,64,987.7850963370423,5000000,MALE,College,Multi-vehicle Collision,None,Total Loss,None,1,?,1,2,?,44132.44824276936,Toyota,0
+805,38,1660.209688529901,1000000,MALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,None,4,?,1,0,YES,99456.45814691299,Volkswagen,0
+806,33,696.3104910775247,1000000,FEMALE,High School,Parked Car,None,Total Loss,Fire,3,YES,2,1,NO,42065.22229569121,Volkswagen,1
+807,71,1954.731567617817,5000000,FEMALE,High School,Vehicle Theft,Side Collision,Major Damage,None,3,NO,1,1,?,60834.97449809257,BMW,0
+808,38,1180.6843120754588,1000000,FEMALE,PhD,Vehicle Theft,Rear Collision,Major Damage,None,1,YES,1,0,YES,10565.777391498863,Toyota,0
+809,28,854.075695019696,2000000,FEMALE,Masters,Vehicle Theft,None,Total Loss,Other,1,NO,0,3,?,45477.35959830623,Volkswagen,1
+810,54,610.245120995019,2000000,FEMALE,High School,Parked Car,None,Major Damage,Fire,1,NO,0,0,YES,23952.712810996934,BMW,0
+811,53,754.6368576313112,1000000,FEMALE,High School,Multi-vehicle Collision,None,Minor Damage,Other,1,YES,2,3,NO,83572.92337726637,Ford,0
+812,52,1279.6609228340265,2000000,FEMALE,High School,Vehicle Theft,Rear Collision,Major Damage,Other,1,?,1,1,YES,78413.56652826723,Toyota,1
+813,36,1005.5047646469295,0,MALE,Masters,Vehicle Theft,Side Collision,Minor Damage,None,4,NO,1,3,?,82435.58196257331,Honda,1
+814,37,1743.3250488239141,5000000,MALE,PhD,Single Vehicle Collision,Front Collision,Total Loss,None,1,?,1,0,YES,72388.58283201934,Audi,0
+815,74,1146.331285492709,0,FEMALE,College,Vehicle Theft,None,Total Loss,Fire,4,YES,2,0,?,83285.05403964312,Honda,0
+816,35,873.0714088814449,5000000,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,None,2,?,1,0,NO,20162.792142474595,Toyota,0
+817,64,1425.7174799060451,1000000,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Minor Damage,None,1,NO,0,3,YES,45259.17328032219,Volkswagen,0
+818,58,1560.1658253281687,0,MALE,PhD,Single Vehicle Collision,Front Collision,Major Damage,Fire,1,NO,2,3,?,69215.50330660222,BMW,0
+819,66,750.5628618514248,1000000,MALE,PhD,Vehicle Theft,None,Trivial Damage,None,4,NO,0,3,?,63775.510543719975,Toyota,0
+820,31,751.4288244324765,1000000,FEMALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Other,2,YES,0,1,?,71663.8128391213,Audi,0
+821,32,555.0071404003145,5000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Fire,4,NO,2,2,YES,22503.412476808047,Toyota,0
+822,48,1604.6030225984607,5000000,MALE,Masters,Parked Car,Front Collision,Trivial Damage,None,4,YES,0,2,YES,9933.627433594474,BMW,0
+823,18,1495.7067914327076,5000000,MALE,PhD,Vehicle Theft,Side Collision,Major Damage,Police,1,?,1,0,YES,91688.97714967016,Honda,0
+824,70,1211.946313624721,0,MALE,PhD,Multi-vehicle Collision,None,Trivial Damage,Fire,3,NO,2,1,NO,56061.17236717911,Ford,1
+825,71,1766.2556734537957,2000000,MALE,Masters,Multi-vehicle Collision,None,Minor Damage,Fire,3,NO,0,3,?,15467.209858290355,Honda,1
+826,71,1708.5052294250797,5000000,FEMALE,Masters,Parked Car,Side Collision,Total Loss,Police,4,NO,1,0,?,79364.31453054742,BMW,0
+827,20,1378.0315465951282,5000000,MALE,College,Parked Car,Side Collision,Total Loss,None,1,?,1,1,NO,91501.50066926533,BMW,1
+828,33,1802.4069207698878,0,MALE,High School,Vehicle Theft,Side Collision,Trivial Damage,None,2,NO,0,0,NO,17039.395505253797,Audi,1
+829,40,808.7618150551524,5000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,3,YES,1,1,YES,81759.50428138414,Toyota,0
+830,74,667.8794290965918,0,MALE,Masters,Parked Car,Front Collision,Trivial Damage,Fire,2,?,2,1,YES,93329.18362578092,Toyota,0
+831,28,904.6244172754843,1000000,MALE,PhD,Parked Car,None,Major Damage,None,3,?,0,2,YES,93842.32386957214,Honda,0
+832,29,585.6302841339723,5000000,MALE,PhD,Vehicle Theft,Front Collision,Total Loss,None,1,?,1,0,YES,91424.23051918477,Ford,0
+833,27,1296.754292001548,5000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Other,4,?,1,3,YES,54687.45913477427,Ford,0
+834,49,1904.9085384424423,1000000,MALE,College,Parked Car,None,Minor Damage,Fire,2,?,0,2,YES,35685.51059366154,Audi,0
+835,33,559.0153110027645,1000000,FEMALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,2,YES,0,2,NO,826.5534886315278,BMW,0
+836,25,683.1648710150403,1000000,FEMALE,College,Parked Car,Side Collision,Total Loss,Police,4,?,0,3,NO,6185.131464465556,Audi,0
+837,55,1178.2985424251528,5000000,MALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Other,2,NO,0,1,NO,42941.01762820932,Toyota,0
+838,29,1900.8125262918575,2000000,MALE,High School,Vehicle Theft,Side Collision,Total Loss,None,3,?,2,3,?,39992.68202451188,Volkswagen,1
+839,41,974.2341574651257,2000000,MALE,High School,Parked Car,None,Trivial Damage,Other,4,?,0,0,?,18552.91956603133,Volkswagen,0
+840,45,1260.8522130325887,2000000,MALE,PhD,Single Vehicle Collision,Side Collision,Minor Damage,None,3,?,2,3,YES,39608.45480036252,Volkswagen,1
+841,70,562.3592885755882,5000000,FEMALE,Masters,Parked Car,Front Collision,Trivial Damage,None,3,?,2,1,NO,17547.541538991274,BMW,0
+842,25,722.5148014431333,1000000,MALE,College,Parked Car,Front Collision,Minor Damage,Other,1,?,0,3,?,84894.24615230647,Audi,1
+843,45,1979.9451844382704,5000000,MALE,PhD,Vehicle Theft,None,Minor Damage,Fire,3,YES,2,1,?,29889.668299772326,Honda,0
+844,53,1947.6780446540683,1000000,MALE,Masters,Single Vehicle Collision,Side Collision,Trivial Damage,None,1,YES,0,1,NO,59896.57858081517,Toyota,0
+845,43,507.4099714016144,5000000,FEMALE,Masters,Multi-vehicle Collision,None,Minor Damage,Other,2,?,0,0,?,50334.02189370877,Volkswagen,0
+846,25,1927.7176781348585,5000000,MALE,College,Single Vehicle Collision,Side Collision,Major Damage,Police,2,YES,1,3,?,5283.019551639823,Ford,0
+847,67,1458.6799067232505,1000000,MALE,PhD,Parked Car,Rear Collision,Trivial Damage,Other,1,NO,0,3,NO,94229.1485771675,Audi,1
+848,45,1801.8774417800332,2000000,FEMALE,Masters,Parked Car,Front Collision,Trivial Damage,Police,3,?,1,0,?,52769.87522722329,Toyota,0
+849,45,1182.1097834507887,1000000,FEMALE,Masters,Parked Car,None,Minor Damage,None,4,NO,2,1,NO,32573.258574842348,Toyota,1
+850,54,1273.3940428688752,0,MALE,Masters,Single Vehicle Collision,Rear Collision,Minor Damage,Other,4,NO,1,3,?,15896.844306343519,Ford,0
+851,58,1233.2698703853803,0,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Other,1,?,2,0,NO,33918.81080921089,Ford,0
+852,53,1500.2963863191567,1000000,MALE,PhD,Parked Car,None,Major Damage,Police,2,NO,0,1,?,2149.109142036611,Ford,1
+853,44,709.4768821344694,5000000,MALE,PhD,Parked Car,None,Minor Damage,Other,2,NO,2,0,?,36419.459719294944,Volkswagen,0
+854,71,544.9603848090169,0,MALE,PhD,Single Vehicle Collision,Rear Collision,Minor Damage,Other,4,NO,2,3,NO,53195.444137720035,Volkswagen,0
+855,34,961.8949123867864,0,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Total Loss,None,1,?,0,0,?,87199.43796050939,Audi,1
+856,26,1557.02114410497,5000000,FEMALE,High School,Multi-vehicle Collision,Rear Collision,Major Damage,Other,4,?,2,2,NO,68768.70432800998,Ford,1
+857,50,802.7801781844225,5000000,MALE,High School,Vehicle Theft,None,Major Damage,Fire,3,NO,0,1,NO,11247.073082010817,Honda,1
+858,70,1510.1486499873758,2000000,MALE,PhD,Vehicle Theft,Rear Collision,Trivial Damage,Police,3,?,1,2,?,14859.857811352313,Toyota,1
+859,37,1954.8680691609056,5000000,FEMALE,College,Parked Car,Side Collision,Major Damage,Other,1,?,0,2,YES,42869.52444505563,Ford,0
+860,30,640.8510736841276,1000000,MALE,High School,Single Vehicle Collision,Front Collision,Trivial Damage,Police,1,NO,0,1,?,19651.204388714905,Toyota,1
+861,45,1508.9031773376894,1000000,MALE,Masters,Parked Car,Front Collision,Total Loss,Police,3,?,2,1,YES,2882.1927805172995,BMW,0
+862,65,1165.6253289568567,2000000,MALE,High School,Vehicle Theft,Rear Collision,Major Damage,Police,2,YES,1,0,YES,80520.98652379522,BMW,1
+863,46,1802.213381566258,0,MALE,Masters,Single Vehicle Collision,Side Collision,Minor Damage,Other,1,?,0,1,?,2050.304812729613,Ford,0
+864,30,765.7246841710789,0,MALE,PhD,Single Vehicle Collision,Front Collision,Total Loss,Other,3,YES,1,2,YES,83085.8915592816,Toyota,0
+865,63,1538.9389283392468,5000000,FEMALE,High School,Vehicle Theft,Rear Collision,Trivial Damage,Police,3,NO,1,2,NO,14495.985906993306,BMW,0
+866,52,1757.1729344721653,1000000,MALE,College,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,2,?,2,3,NO,97470.3732396309,Ford,0
+867,23,1916.9213292110348,0,MALE,High School,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,2,NO,0,1,YES,60427.00379143639,Toyota,0
+868,35,1524.8720424344688,2000000,MALE,High School,Single Vehicle Collision,None,Total Loss,Fire,2,NO,2,2,NO,73524.79886582655,Ford,1
+869,68,1245.762146012641,2000000,FEMALE,High School,Parked Car,Rear Collision,Trivial Damage,Police,2,NO,0,3,?,11137.31443400968,Volkswagen,1
+870,22,1426.770860301821,1000000,FEMALE,PhD,Multi-vehicle Collision,None,Major Damage,None,4,NO,1,3,NO,86224.19693780286,Toyota,0
+871,64,1803.3574767180774,2000000,FEMALE,College,Parked Car,None,Minor Damage,Police,2,NO,0,0,YES,83935.31505286669,BMW,1
+872,42,1355.9146199582447,2000000,FEMALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,4,?,0,2,?,65333.97388101759,Ford,0
+873,19,545.5805895452553,1000000,MALE,College,Multi-vehicle Collision,None,Total Loss,Other,1,YES,1,0,NO,50277.2589730792,BMW,0
+874,27,1896.4230432604668,5000000,FEMALE,PhD,Parked Car,Side Collision,Trivial Damage,Fire,3,?,1,2,?,72176.76839585409,Ford,0
+875,73,1534.2901265473417,5000000,MALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,None,4,?,0,0,YES,692.2287121541273,Audi,1
+876,47,1514.7700786658697,2000000,MALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,1,?,2,0,NO,59284.831464306095,BMW,0
+877,67,823.5127285965757,5000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Total Loss,None,1,?,0,1,?,84755.87287943074,BMW,0
+878,62,1488.3282053489856,5000000,FEMALE,College,Parked Car,Rear Collision,Minor Damage,Police,4,YES,1,0,?,35754.29872875801,Honda,0
+879,22,1090.7966084812379,2000000,FEMALE,PhD,Vehicle Theft,Rear Collision,Major Damage,Other,1,?,2,1,NO,10918.10671264339,Volkswagen,0
+880,72,1476.849465562238,5000000,FEMALE,High School,Multi-vehicle Collision,None,Minor Damage,Other,1,NO,1,3,?,42145.6372493463,BMW,0
+881,73,659.889545461986,2000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,4,?,1,2,?,72737.73446094483,Toyota,0
+882,50,1486.767956904554,0,MALE,College,Vehicle Theft,Front Collision,Total Loss,Other,1,?,2,3,YES,10819.390916030186,Ford,0
+883,71,1999.1205886559999,1000000,FEMALE,High School,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,2,YES,1,2,YES,20684.25116526771,Audi,0
+884,18,572.3180582908341,1000000,FEMALE,Masters,Vehicle Theft,None,Trivial Damage,Fire,2,YES,1,3,YES,14840.429498187123,Toyota,1
+885,35,1965.761276331976,5000000,FEMALE,College,Vehicle Theft,Side Collision,Major Damage,None,3,NO,1,2,YES,79715.08078196496,Toyota,0
+886,49,1110.361941084306,5000000,MALE,College,Parked Car,None,Major Damage,Fire,1,?,1,0,YES,6382.972983003435,Toyota,0
+887,64,1806.1301755058887,5000000,FEMALE,Masters,Single Vehicle Collision,None,Major Damage,None,3,?,1,2,YES,68689.99156123186,Toyota,0
+888,66,1673.5782260874103,1000000,MALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Other,2,?,1,2,NO,36709.04638324382,Audi,1
+889,28,1350.5243914800017,0,FEMALE,PhD,Parked Car,Rear Collision,Total Loss,Fire,2,NO,1,3,YES,75603.5451642417,Honda,0
+890,38,1607.6738138769897,0,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Fire,2,YES,1,3,?,96441.90353652537,Volkswagen,1
+891,43,1817.7733419520218,1000000,MALE,High School,Multi-vehicle Collision,None,Major Damage,Police,1,NO,1,3,NO,11543.07542868958,BMW,0
+892,42,1106.2104824765495,0,FEMALE,PhD,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,1,?,0,1,?,31507.0656026391,Toyota,1
+893,39,990.549742344858,1000000,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Fire,2,YES,0,1,YES,81031.5302291138,BMW,0
+894,44,1501.390078345377,0,MALE,Masters,Vehicle Theft,Front Collision,Minor Damage,Police,3,YES,1,2,YES,26689.22276651253,BMW,0
+895,66,1711.7689129118878,2000000,MALE,Masters,Vehicle Theft,Side Collision,Major Damage,Police,3,NO,0,2,?,21590.54764489949,Toyota,0
+896,30,1643.4277021649236,2000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Other,4,YES,2,0,?,82555.25998911027,Honda,0
+897,50,1696.7204732879518,1000000,FEMALE,College,Vehicle Theft,Rear Collision,Minor Damage,Fire,2,YES,0,0,?,98709.52816419642,BMW,1
+898,51,1153.3749722193995,0,FEMALE,Masters,Parked Car,None,Total Loss,Other,3,?,1,2,NO,55732.37095578178,Ford,1
+899,58,1726.7513242625323,5000000,MALE,Masters,Vehicle Theft,Side Collision,Total Loss,Other,2,?,1,1,YES,27877.069958500593,BMW,0
+900,52,680.3135830559127,0,FEMALE,PhD,Parked Car,None,Total Loss,Police,3,YES,0,2,?,39916.73956384539,Volkswagen,0
+901,18,1316.7336469412744,2000000,MALE,College,Multi-vehicle Collision,Rear Collision,Major Damage,None,4,YES,1,0,YES,17096.01970562254,Toyota,0
+902,38,508.63799074718236,2000000,FEMALE,High School,Vehicle Theft,Side Collision,Minor Damage,Other,4,NO,2,1,?,76212.53916118617,Audi,0
+903,65,986.8787448504054,0,MALE,PhD,Vehicle Theft,Rear Collision,Minor Damage,None,2,NO,2,1,YES,77370.05438049452,BMW,0
+904,72,1049.6923023070967,0,MALE,PhD,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,3,YES,1,0,NO,87524.58713901119,Honda,1
+905,23,1094.259037413883,5000000,MALE,High School,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,1,?,2,2,YES,2757.596103296731,Ford,1
+906,45,1543.2008100347932,5000000,FEMALE,PhD,Vehicle Theft,Front Collision,Trivial Damage,Fire,4,YES,2,3,?,56241.936028475284,Ford,0
+907,34,1082.8371519055186,0,MALE,College,Vehicle Theft,Front Collision,Minor Damage,Fire,2,YES,0,2,YES,21504.11789088412,Audi,1
+908,22,1173.040433933796,0,MALE,Masters,Multi-vehicle Collision,None,Trivial Damage,Police,2,?,2,2,NO,34154.21324768648,Volkswagen,0
+909,48,856.3161963114912,0,MALE,College,Parked Car,Front Collision,Minor Damage,Fire,3,?,0,0,NO,78517.0659671221,Audi,0
+910,22,1059.87768744401,0,MALE,High School,Vehicle Theft,Rear Collision,Minor Damage,Police,2,NO,1,1,YES,19284.161870913467,Volkswagen,0
+911,55,840.9044408947273,1000000,MALE,High School,Single Vehicle Collision,Rear Collision,Total Loss,None,4,NO,0,0,?,63870.340883050856,BMW,0
+912,20,609.7938856526655,0,MALE,PhD,Vehicle Theft,Front Collision,Trivial Damage,Fire,2,NO,1,2,NO,65491.16250323746,Toyota,0
+913,70,1405.1728900720668,5000000,FEMALE,College,Single Vehicle Collision,None,Total Loss,Police,2,NO,1,3,NO,95413.98209873984,Honda,0
+914,40,1502.3191978325244,2000000,FEMALE,College,Single Vehicle Collision,Front Collision,Major Damage,Other,1,?,1,3,YES,77538.57676004081,Ford,0
+915,54,1429.2355190144217,1000000,MALE,High School,Vehicle Theft,Side Collision,Major Damage,Fire,1,YES,1,3,NO,80383.15120065397,Audi,0
+916,70,1195.2410657008586,0,FEMALE,College,Vehicle Theft,Side Collision,Major Damage,None,4,NO,1,0,NO,53206.91482688756,Honda,1
+917,54,1069.6786702688446,2000000,FEMALE,High School,Single Vehicle Collision,Side Collision,Minor Damage,Police,3,NO,0,1,?,18759.40263552083,Volkswagen,0
+918,27,1795.0004743577379,1000000,MALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,1,?,1,0,?,42613.78023526333,Toyota,1
+919,27,1278.622677704327,2000000,MALE,College,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,3,?,2,3,?,54994.00839383085,Ford,1
+920,36,1218.7728164445964,0,MALE,College,Vehicle Theft,Front Collision,Trivial Damage,Fire,4,YES,2,2,YES,67874.08324619987,Ford,0
+921,34,538.4630987096535,0,FEMALE,High School,Parked Car,Side Collision,Total Loss,None,1,YES,1,1,NO,60810.14027200953,Volkswagen,0
+922,38,1011.8717414392345,5000000,MALE,PhD,Multi-vehicle Collision,None,Minor Damage,Police,3,?,2,0,YES,39458.38510883263,Toyota,1
+923,31,1070.2934281787857,0,FEMALE,College,Vehicle Theft,Rear Collision,Total Loss,Other,1,NO,0,0,NO,26604.77938888456,Ford,0
+924,26,1098.2341713453507,0,MALE,High School,Multi-vehicle Collision,Front Collision,Total Loss,Other,4,NO,0,1,NO,16906.26123604794,Toyota,1
+925,63,1370.2585538409985,1000000,FEMALE,High School,Parked Car,None,Total Loss,Other,4,NO,1,1,NO,69415.1540885994,Ford,0
+926,18,1300.4038200903178,5000000,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Police,1,YES,1,2,?,64575.32756381725,BMW,0
+927,68,1411.857639190167,1000000,MALE,College,Parked Car,Rear Collision,Trivial Damage,Other,3,NO,1,1,YES,68768.50932920488,Volkswagen,1
+928,62,1647.3248923131923,2000000,FEMALE,PhD,Vehicle Theft,Rear Collision,Major Damage,None,2,NO,2,2,YES,37315.492534999205,Toyota,1
+929,30,1719.4786080741403,0,FEMALE,High School,Parked Car,None,Major Damage,Police,2,?,2,3,NO,26314.541474817426,Honda,1
+930,21,1577.1846143397415,2000000,FEMALE,High School,Multi-vehicle Collision,None,Total Loss,Fire,1,NO,0,3,YES,75996.16073522445,BMW,0
+931,18,1933.285543932402,1000000,FEMALE,Masters,Multi-vehicle Collision,Side Collision,Major Damage,None,3,?,2,0,?,77387.37476602788,Honda,1
+932,66,527.3488740145424,0,FEMALE,High School,Parked Car,None,Total Loss,Fire,2,NO,0,3,YES,45616.07575928738,Volkswagen,1
+933,57,793.6669785253191,0,FEMALE,PhD,Parked Car,None,Trivial Damage,Other,4,YES,2,3,NO,61229.21806825569,Ford,1
+934,49,511.3443124672132,1000000,MALE,Masters,Parked Car,None,Trivial Damage,None,3,NO,0,2,?,37414.61445675095,Honda,0
+935,51,1471.2120712319045,1000000,FEMALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Police,2,NO,1,0,?,70224.52529196869,BMW,0
+936,45,1847.0458234249804,1000000,MALE,Masters,Multi-vehicle Collision,Front Collision,Minor Damage,None,3,?,2,1,NO,83588.58750512234,Toyota,1
+937,48,865.223444864449,1000000,MALE,College,Vehicle Theft,Side Collision,Total Loss,Fire,1,?,0,0,YES,68854.50440583138,Audi,0
+938,25,1890.55181719446,1000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,3,?,2,3,NO,51307.004422028935,Honda,0
+939,56,590.4010854343413,0,MALE,High School,Single Vehicle Collision,Front Collision,Total Loss,None,2,NO,1,1,YES,45919.930153287794,Audi,0
+940,43,1901.6540402082715,1000000,FEMALE,Masters,Vehicle Theft,None,Major Damage,None,1,NO,0,0,YES,64267.73313247685,Volkswagen,0
+941,51,1027.4340308594515,0,FEMALE,PhD,Multi-vehicle Collision,Side Collision,Major Damage,None,3,YES,2,0,?,68013.10807097288,Honda,0
+942,71,652.1312426738248,0,MALE,College,Multi-vehicle Collision,Front Collision,Trivial Damage,None,4,NO,2,0,NO,55917.071408101445,Honda,0
+943,71,1228.8076387794886,1000000,MALE,PhD,Vehicle Theft,Front Collision,Total Loss,Police,2,YES,1,0,?,62531.73328322876,Toyota,1
+944,20,885.1648515807619,1000000,FEMALE,PhD,Vehicle Theft,Side Collision,Trivial Damage,Fire,1,?,1,2,NO,9749.20938120377,Ford,0
+945,67,927.3093529428843,5000000,FEMALE,College,Multi-vehicle Collision,None,Major Damage,None,3,?,0,0,NO,95181.37506261845,BMW,0
+946,29,960.9349473894299,0,MALE,College,Vehicle Theft,Front Collision,Trivial Damage,Police,4,?,2,3,?,79098.2290668302,BMW,0
+947,18,1704.5388467489952,1000000,MALE,College,Parked Car,Rear Collision,Total Loss,Fire,2,YES,2,3,NO,37455.39418370771,BMW,0
+948,71,1308.7419150128817,1000000,MALE,College,Vehicle Theft,Front Collision,Major Damage,None,4,NO,1,2,NO,56324.97983426764,Volkswagen,0
+949,61,966.9615487340054,1000000,MALE,Masters,Vehicle Theft,Rear Collision,Minor Damage,Fire,3,?,1,1,YES,4827.720560628492,Ford,0
+950,22,1415.5006749663776,5000000,FEMALE,Masters,Vehicle Theft,None,Major Damage,Fire,3,NO,0,1,NO,4218.658618506133,Audi,0
+951,47,1574.2260113347904,5000000,FEMALE,Masters,Multi-vehicle Collision,Front Collision,Minor Damage,Police,1,NO,2,3,NO,25154.753677685072,BMW,1
+952,47,908.9360011003007,2000000,FEMALE,Masters,Parked Car,Side Collision,Trivial Damage,Fire,4,?,2,3,?,69001.19407222586,Audi,0
+953,74,1120.3236522880272,0,FEMALE,High School,Single Vehicle Collision,Side Collision,Trivial Damage,Police,1,YES,0,2,?,85229.56000522117,Ford,0
+954,34,682.8291400054213,2000000,MALE,Masters,Single Vehicle Collision,Front Collision,Total Loss,None,2,NO,0,1,NO,55962.669409986855,Volkswagen,0
+955,65,771.7240243020206,1000000,MALE,College,Parked Car,None,Minor Damage,Fire,1,?,1,1,YES,53260.06068427701,Ford,0
+956,64,1521.676780947474,5000000,FEMALE,PhD,Parked Car,None,Trivial Damage,Fire,2,NO,1,0,YES,40290.722425767446,Toyota,1
+957,40,772.1575215434405,5000000,FEMALE,Masters,Parked Car,Side Collision,Minor Damage,Other,3,NO,0,0,?,16243.635800206315,BMW,1
+958,32,1287.7450755005902,2000000,FEMALE,High School,Multi-vehicle Collision,Front Collision,Trivial Damage,None,3,NO,0,0,NO,11923.574722526093,Volkswagen,0
+959,54,1563.569392583649,5000000,FEMALE,College,Single Vehicle Collision,None,Major Damage,None,4,NO,2,2,NO,76091.9081459745,Toyota,0
+960,38,660.3153846421158,1000000,FEMALE,PhD,Parked Car,Side Collision,Trivial Damage,Other,2,NO,0,3,YES,92757.6047745279,BMW,0
+961,31,1350.9683294433553,5000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Total Loss,Other,3,YES,0,2,YES,45882.493316988686,Ford,0
+962,19,884.8441755520457,2000000,FEMALE,Masters,Single Vehicle Collision,Front Collision,Major Damage,Police,4,YES,2,1,YES,65978.62130569226,Ford,1
+963,28,1944.3903128563697,1000000,FEMALE,PhD,Vehicle Theft,Rear Collision,Total Loss,Police,4,?,0,3,?,91454.31932300603,Honda,0
+964,68,1225.318470079887,2000000,FEMALE,Masters,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,1,YES,1,0,NO,9102.35193012104,Honda,0
+965,56,1708.9888246627372,5000000,MALE,Masters,Single Vehicle Collision,None,Minor Damage,Fire,4,YES,1,2,?,77071.09716659108,Ford,0
+966,55,1325.3398132343928,2000000,FEMALE,College,Multi-vehicle Collision,None,Total Loss,Fire,3,YES,2,2,NO,61720.00674911996,Ford,0
+967,51,565.1187992822288,2000000,MALE,College,Single Vehicle Collision,None,Trivial Damage,Fire,1,NO,0,0,?,59903.85416510315,Audi,0
+968,55,1449.7270633910334,0,MALE,High School,Single Vehicle Collision,Front Collision,Minor Damage,Police,2,NO,1,2,NO,29324.788805308825,Audi,0
+969,67,1927.1050133099855,5000000,FEMALE,College,Vehicle Theft,Rear Collision,Trivial Damage,None,2,?,1,0,YES,68420.94614228992,Toyota,1
+970,51,1402.4177302194967,5000000,FEMALE,College,Multi-vehicle Collision,Front Collision,Major Damage,Fire,3,?,1,1,YES,79500.29570659557,Honda,0
+971,35,1728.7832891401854,2000000,MALE,Masters,Parked Car,None,Major Damage,None,3,?,1,3,YES,11374.530677875346,Honda,0
+972,47,1826.3096950226118,0,MALE,College,Vehicle Theft,Rear Collision,Trivial Damage,Fire,1,NO,0,1,?,53398.79095500028,Ford,0
+973,32,842.1196579233988,5000000,FEMALE,Masters,Vehicle Theft,Front Collision,Trivial Damage,Other,1,YES,0,1,YES,10216.391580642225,Ford,1
+974,44,818.06725986234,1000000,MALE,Masters,Single Vehicle Collision,Front Collision,Minor Damage,Fire,3,YES,0,0,NO,87270.1445278347,Toyota,0
+975,68,1416.4714832764876,2000000,FEMALE,College,Parked Car,Side Collision,Trivial Damage,Fire,3,NO,0,2,?,50812.908593369095,Volkswagen,1
+976,51,1116.542704710057,5000000,FEMALE,High School,Multi-vehicle Collision,Front Collision,Total Loss,Fire,2,?,1,1,NO,80815.77235714966,Volkswagen,1
+977,69,1759.7919543000805,1000000,FEMALE,High School,Parked Car,None,Total Loss,Police,2,?,2,1,?,36871.75520285481,Volkswagen,1
+978,74,1850.0346850970168,5000000,MALE,PhD,Parked Car,Front Collision,Trivial Damage,Other,2,?,2,1,NO,12595.31485895091,Honda,0
+979,55,1030.132068954077,1000000,MALE,PhD,Parked Car,Rear Collision,Total Loss,Fire,3,NO,1,2,NO,4245.780508132577,Audi,0
+980,50,855.3058384617232,2000000,FEMALE,College,Parked Car,Front Collision,Trivial Damage,Fire,4,?,1,2,?,28222.811115160315,Volkswagen,0
+981,41,1670.7882728657928,5000000,MALE,High School,Parked Car,Side Collision,Minor Damage,None,3,?,2,0,?,24498.946666371445,BMW,0
+982,32,912.2090533222042,5000000,MALE,Masters,Single Vehicle Collision,Rear Collision,Total Loss,Other,3,NO,2,1,YES,56079.16220459419,Toyota,0
+983,47,1733.9214777705176,0,MALE,PhD,Single Vehicle Collision,Rear Collision,Total Loss,Fire,2,YES,1,3,YES,2271.7099225643647,Volkswagen,0
+984,72,1135.607380473144,2000000,MALE,Masters,Vehicle Theft,Side Collision,Trivial Damage,None,3,NO,1,2,NO,52104.99737548742,BMW,1
+985,59,1501.3248489372058,1000000,MALE,PhD,Single Vehicle Collision,None,Total Loss,None,1,NO,0,0,NO,39237.99702699912,Volkswagen,0
+986,68,643.3029707520022,5000000,MALE,College,Vehicle Theft,Rear Collision,Major Damage,Police,3,NO,0,1,NO,57754.51476445277,Audi,0
+987,34,1435.7889870148597,5000000,MALE,High School,Vehicle Theft,None,Minor Damage,None,3,NO,2,3,?,70271.51106222143,Audi,0
+988,22,1177.6515181058437,1000000,FEMALE,PhD,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,3,YES,1,2,?,63445.78531347592,Volkswagen,0
+989,46,1379.9126947632112,2000000,MALE,High School,Parked Car,Rear Collision,Total Loss,Police,3,?,2,3,YES,98465.9725003993,BMW,0
+990,21,752.0213116172952,0,MALE,Masters,Single Vehicle Collision,None,Total Loss,Police,4,NO,0,2,NO,13912.707853299418,Toyota,0
+991,27,1605.310617416273,0,MALE,College,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,3,YES,0,0,YES,43030.72719208487,BMW,0
+992,73,1794.1956163148427,5000000,MALE,High School,Single Vehicle Collision,None,Major Damage,Other,1,?,2,3,?,42540.59059066678,Toyota,0
+993,34,825.1097001361635,1000000,MALE,College,Vehicle Theft,Side Collision,Total Loss,None,1,?,0,1,?,41763.61504992178,Volkswagen,1
+994,27,643.5718332802426,5000000,MALE,High School,Single Vehicle Collision,None,Total Loss,Police,3,?,1,1,?,66413.45936506256,Toyota,1
+995,34,535.4578790695045,1000000,MALE,Masters,Parked Car,Side Collision,Major Damage,Other,2,NO,2,2,YES,49033.82324861758,Ford,1
+996,37,1462.957250664899,0,MALE,Masters,Vehicle Theft,Rear Collision,Trivial Damage,Fire,4,NO,1,1,?,51791.51272531501,Honda,0
+997,41,1410.641054133171,2000000,FEMALE,College,Vehicle Theft,None,Major Damage,None,3,?,1,3,NO,43292.36361546179,Honda,0
+998,22,1320.046119071105,1000000,MALE,Masters,Multi-vehicle Collision,Rear Collision,Trivial Damage,None,3,?,0,0,YES,99170.7761557544,Audi,0
+999,51,847.9206441739632,0,MALE,PhD,Parked Car,None,Minor Damage,Police,3,?,1,2,?,92763.37874702232,Ford,0
+1000,23,1086.358993858272,5000000,MALE,High School,Vehicle Theft,Side Collision,Minor Damage,None,2,?,2,3,YES,30841.64651750066,Honda,0

@@ -1,0 +1,15 @@
+[ 2026-05-06 21:49:09,775 ] 15 __main__ - INFO - Starting the training pipeline
+[ 2026-05-06 21:49:09,798 ] 38 src.generate_data - INFO - Generated 1000 samples and saved to data/insurance_fraud.csv
+[ 2026-05-06 21:49:09,799 ] 12 src.data_ingestion - INFO - Entered the data ingestion method
+[ 2026-05-06 21:49:09,817 ] 15 src.data_ingestion - INFO - Read the dataset from data/insurance_fraud.csv
+[ 2026-05-06 21:49:09,817 ] 12 src.data_preprocessing - INFO - Entered the data preprocessing method
+[ 2026-05-06 21:49:09,828 ] 28 src.data_preprocessing - INFO - Data split into train and test sets
+[ 2026-05-06 21:49:09,829 ] 17 src.feature_engineering - INFO - Entered the feature engineering method
+[ 2026-05-06 21:49:09,831 ] 22 src.feature_engineering - INFO - Categorical columns: ['insured_sex', 'insured_education_level', 'incident_type', 'collision_type', 'incident_severity', 'authorities_contacted', 'property_damage', 'police_report_available', 'auto_make']
+[ 2026-05-06 21:49:09,831 ] 23 src.feature_engineering - INFO - Numerical columns: ['age', 'policy_annual_premium', 'umbrella_limit', 'number_of_vehicles_involved', 'bodily_injuries', 'witnesses', 'total_claim_amount']
+[ 2026-05-06 21:49:09,848 ] 45 src.feature_engineering - INFO - Feature engineering completed and preprocessor saved
+[ 2026-05-06 21:49:09,848 ] 15 src.model_training - INFO - Entered the model training method
+[ 2026-05-06 21:49:27,670 ] 33 src.model_training - INFO - Model training completed and logged to MLflow
+[ 2026-05-06 21:49:27,674 ] 12 src.model_evaluation - INFO - Entered the model evaluation method
+[ 2026-05-06 21:49:27,691 ] 21 src.model_evaluation - INFO - Accuracy: 0.74, Precision: 1.0, Recall: 0.018867924528301886, F1: 0.037037037037037035
+[ 2026-05-06 21:49:27,772 ] 41 __main__ - INFO - Pipeline completed successfully with accuracy: 0.74
